@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "collected_at": "2026-11-29T03:11:25.827Z",
+ "collected_at": "2026-11-29T03:20:18.748Z",
  "app": {
   "day": "2026-11-28",
   "signups": 15,
@@ -13,9 +13,9 @@
     "calls_1on1": 20,
     "talk_joins": 14,
     "members_total": {
-     "pending": 70,
+     "pending": 71,
      "approved": 46,
-     "rejected": 19
+     "rejected": 18
     }
    },
    "US": {
@@ -34,9 +34,9 @@
   "calls_1on1": 20,
   "talk_joins": 14,
   "members_total": {
-   "pending": 70,
+   "pending": 71,
    "approved": 49,
-   "rejected": 19
+   "rejected": 18
   },
   "profiles_total": 138,
   "visits_by_source": {
@@ -207,8 +207,8 @@
  ],
  "meta_cap": {
   "spend_cap": 1500000,
-  "spent_since_cap": 1400014,
-  "left": 99986
+  "spent_since_cap": 1400935,
+  "left": 99065
  },
  "seo": {
   "range": "2026-11-20~2026-11-26",
