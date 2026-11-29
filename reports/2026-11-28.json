@@ -1,0 +1,269 @@
+{
+ "day": "2026-11-28",
+ "collected_at": "2026-11-29T03:11:25.827Z",
+ "app": {
+  "day": "2026-11-28",
+  "signups": 15,
+  "approved": 3,
+  "by_market": {
+   "KR": {
+    "signups": 15,
+    "approved": 3,
+    "onboarded": 15,
+    "calls_1on1": 20,
+    "talk_joins": 14,
+    "members_total": {
+     "pending": 70,
+     "approved": 46,
+     "rejected": 19
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 0,
+    "members_total": {
+     "approved": 3
+    }
+   }
+  },
+  "onboarded": 15,
+  "purchases": {},
+  "calls_1on1": 20,
+  "talk_joins": 14,
+  "members_total": {
+   "pending": 70,
+   "approved": 49,
+   "rejected": 19
+  },
+  "profiles_total": 138,
+  "visits_by_source": {
+   "fb": 51,
+   "ig": 837,
+   "th": 9,
+   "meta": 44,
+   "direct": 107,
+   "threads": 5,
+   "(not set)": 54,
+   "app_store": 425,
+   "instagram": 3,
+   "apps.instagram.com": 59
+  },
+  "signups_by_source": {
+   "meta": 4,
+   "(모름)": 4,
+   "app_store": 7
+  },
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {}
+ },
+ "instagram": {
+  "followers": 17,
+  "posts": 167,
+  "recent": [
+   {
+    "at": "2026-11-25T03:42:50+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "셀소 해볼 사람? ",
+    "url": "https://www.instagram.com/reel/DgJlwdTgf1E/"
+   },
+   {
+    "at": "2026-11-24T03:42:07+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "썸붕 후 연락, 딱 한 번은 해도 되는 경우. ",
+    "url": "https://www.instagram.com/reel/DgHA4doIJGu/"
+   },
+   {
+    "at": "2026-11-23T03:41:58+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "썸인지 친절인지 헷갈릴 때, 말보다 일정을 보세요. ",
+    "url": "https://www.instagram.com/reel/DgEcEkWTcng/"
+   },
+   {
+    "at": "2026-11-22T03:42:56+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "오래 가는 연애는 취향보다 대화 습관이 닮아 있었습니다. ",
+    "url": "https://www.instagram.com/reel/DgB3Y_FJIhg/"
+   },
+   {
+    "at": "2026-11-21T03:42:35+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "결혼할 사람에게 설렘보다 먼저 봐야 할 것 세 가지. ",
+    "url": "https://www.instagram.com/reel/Df_SjP5Slr_/"
+   },
+   {
+    "at": "2026-11-21T00:56:06+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "11월 20일 NEW 회원 새로 들어온 탑노트 회원이에요.",
+    "url": "https://www.instagram.com/reel/Df-_fuYSXlw/"
+   },
+   {
+    "at": "2026-11-20T13:15:57+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "술집 미팅 말고, 전화 미팅 2:2 어색한 건배 없이 집에서 10분.",
+    "url": "https://www.instagram.com/reel/Df9vXtUBE6i/"
+   },
+   {
+    "at": "2026-11-20T13:15:14+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "사진 0장으로 소개팅하면? 얼굴도 모르고 목소리로 3분.",
+    "url": "https://www.instagram.com/reel/Df9vSZAp-nj/"
+   },
+   {
+    "at": "2026-11-20T03:42:22+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "여자들한테 물어봤습니다. 소개팅 남자한테 제일 먼저 보는 건?",
+    "url": "https://www.instagram.com/reel/Df8tuojtYUM/"
+   },
+   {
+    "at": "2026-11-20T00:29:10+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "11월 19일 NEW 회원 새로 들어온 탑노트 회원이에요.",
+    "url": "https://www.instagram.com/reel/Df8XnlChvTS/"
+   },
+   {
+    "at": "2026-11-19T07:23:38+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "「도착하면 연락 주세요」는 호감일까요, 그냥 예의일까요? ",
+    "url": "https://www.instagram.com/reel/Df6iQdmptdq/"
+   },
+   {
+    "at": "2026-11-19T06:06:49+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "연락은 얼마나 자주 해야 할까. 정답은 없지만 기준은 있어요.",
+    "url": "https://www.instagram.com/reel/Df6ZdgkqzJ_/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-11-29T01:36:08+0000",
+   "text": "일요일 아침 브런치 카페에서 옆 테이블이 소개팅 중이었는데\n30분 동안 ",
+   "error": "insights"
+  },
+  {
+   "at": "2026-11-28T20:31:56+0000",
+   "text": "토요일 밤인데 아무 약속이 없다는 게\n편하면서도 이상하게 서운해요.\n\n누",
+   "error": "insights"
+  },
+  {
+   "at": "2026-11-28T20:30:52+0000",
+   "text": "토요일 밤 11시, 넷플릭스 틀어 놓고 폰만 보고 계신 분.\n사진 100",
+   "error": "insights"
+  },
+  {
+   "at": "2026-11-28T12:26:54+0000",
+   "text": "앱스토어에 올라온 리뷰 하나, 그대로 옮겨 볼게요.\n「소개팅 어플만 5번",
+   "error": "insights"
+  },
+  {
+   "at": "2026-11-28T12:25:48+0000",
+   "text": "카톡으로 2주 동안 매일 연락하다가\n처음 통화한 날 10분 만에 식었다는",
+   "error": "insights"
+  },
+  {
+   "at": "2026-11-28T12:24:46+0000",
+   "text": "토요일 저녁, 친구랑 둘이 「뭐 하지」만 하고 계신 분들.\n오늘은 넷이서",
+   "error": "insights"
+  }
+ ],
+ "meta_ads": [
+  {
+   "campaign": "beet_merged_1123",
+   "spend": 211162,
+   "impressions": 5491,
+   "clicks": 149,
+   "ctr": 2.713531,
+   "installs": 0,
+   "link_clicks": 124
+  }
+ ],
+ "meta_cap": {
+  "spend_cap": 1500000,
+  "spent_since_cap": 1400014,
+  "left": 99986
+ },
+ "seo": {
+  "range": "2026-11-20~2026-11-26",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
