@@ -15,7 +15,13 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const json = async (r) => { const b = await r.json(); if (!r.ok || b.error) throw new Error(`${r.status} ${JSON.stringify(b.error ?? b)}`); return b; };
 const t = loadTokens().threads;
 const call = async (path, params) => json(await fetch(`${TH}/${path}`, { method: 'POST', body: new URLSearchParams({ ...params, access_token: t.access_token }) }));
-const publish = async (params) => { const box = await call(`${t.user_id}/threads`, params); await sleep(params.image_url ? 15000 : 3000); return (await call(`${t.user_id}/threads_publish`, { creation_id: box.id })).id; };
+const publish = async (params) => {
+  const box = await call(`${t.user_id}/threads`, params);
+  if (params.video_url) { // 영상은 처리가 끝나야 올릴 수 있다(최대 5분)
+    for (let i = 0; ; i++) { await sleep(5000); const st = await json(await fetch(`${TH}/${box.id}?fields=status,error_message&access_token=${t.access_token}`)); if (st.status === 'FINISHED') break; if (st.status === 'ERROR' || i > 60) throw new Error(`영상 처리 실패 ${st.error_message ?? st.status}`); }
+  } else await sleep(params.image_url ? 15000 : 3000);
+  return (await call(`${t.user_id}/threads_publish`, { creation_id: box.id })).id;
+};
 
 // 서버(--once)는 GitHub 예약이 몇 시간씩 밀릴 수 있어서(2026-12-01 확인: 저녁 글이 새벽에 몰려 올라감)
 // ① 2시간 넘게 밀린 글은 몰아서 올리지 않고 다음 빈 시간(08~23시, 다른 글과 40분 이상 간격)으로 미룬다
@@ -53,7 +59,8 @@ for (const file of files) for (;;) {
   const bad = checkExternalCopy(next.parts.join('\n'), { where: next.key });
   if (bad.length) { console.error('[검사 걸림 · 안 올림]', bad.join(' / ')); const f2 = JSON.parse(readFileSync(file, 'utf8')); Object.assign(f2.find((x) => x.key === next.key), { skip: true, blocked: bad }); writeFileSync(file, JSON.stringify(f2, null, 2) + '\n'); continue; }
   // "image": "threads-img/파일.jpg" 이 있으면 원글에 사진(공개 사이트 docs/ 아래 주소)을 붙인다.
-  const media = next.image ? { media_type: 'IMAGE', image_url: `https://gimzimean.github.io/topnote-social/${next.image}` } : { media_type: 'TEXT' };
+  // "video": "reels/…/파일.mp4" 이 있으면 원글에 영상(2026-12-01 대표 「스레드에도 올려줘」).
+  const media = next.video ? { media_type: 'VIDEO', video_url: `https://gimzimean.github.io/topnote-social/${next.video}` } : next.image ? { media_type: 'IMAGE', image_url: `https://gimzimean.github.io/topnote-social/${next.image}` } : { media_type: 'TEXT' };
   const id = await publish({ ...media, text: next.parts[0].slice(0, 500), topic_tag: next.topic });
   console.log('[원글]', next.key, id);
   let parent = id;
