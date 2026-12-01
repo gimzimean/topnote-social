@@ -17,7 +17,33 @@ const t = loadTokens().threads;
 const call = async (path, params) => json(await fetch(`${TH}/${path}`, { method: 'POST', body: new URLSearchParams({ ...params, access_token: t.access_token }) }));
 const publish = async (params) => { const box = await call(`${t.user_id}/threads`, params); await sleep(params.image_url ? 15000 : 3000); return (await call(`${t.user_id}/threads_publish`, { creation_id: box.id })).id; };
 
+// 서버(--once)는 GitHub 예약이 몇 시간씩 밀릴 수 있어서(2026-12-01 확인: 저녁 글이 새벽에 몰려 올라감)
+// ① 2시간 넘게 밀린 글은 몰아서 올리지 않고 다음 빈 시간(08~23시, 다른 글과 40분 이상 간격)으로 미룬다
+// ② 한 번 돌 때 1개만 올린다.
+const LATE = 2 * 3600e3, GAP = 40 * 60e3;
+if (once) {
+  const all = files.map((f) => ({ f, q: JSON.parse(readFileSync(f, 'utf8')) }));
+  const pending = () => all.flatMap(({ q }) => q.filter((x) => !x.posted && !x.skip));
+  const kstHour = (ms) => new Date(ms + 9 * 3600e3).getUTCHours();
+  const free = (ms) => kstHour(ms) >= 8 && kstHour(ms) <= 23 && pending().every((x) => Math.abs(new Date(x.at).getTime() - ms) >= GAP);
+  for (const { f, q } of all) {
+    let moved = false;
+    for (const x of q.filter((x) => !x.posted && !x.skip && Date.now() - new Date(x.at).getTime() > LATE)) {
+      x.lateFrom ??= x.at; x.at = '1970-01-01T00:00:00Z'; // 자기 자리는 빈 것으로 보고 찾는다
+      let t = Math.ceil((Date.now() + 10 * 60e3) / 600e3) * 600e3;
+      while (!free(t)) t += 600e3;
+      x.at = new Date(t + 9 * 3600e3).toISOString().slice(0, 19) + '+09:00';
+      console.log('[밀려서 미룸]', x.key, '→', x.at); moved = true;
+    }
+    if (moved) { q.sort((a, b) => new Date(a.at) - new Date(b.at)); writeFileSync(f, JSON.stringify(q, null, 2) + '\n'); }
+  }
+  const due = all.flatMap(({ f, q }) => q.filter((x) => !x.posted && !x.skip && new Date(x.at) <= Date.now()).map((x) => ({ f, x })))
+    .sort((a, b) => new Date(a.x.at) - new Date(b.x.at))[0];
+  files.length = 0; if (due) files.push(due.f); else console.log('지금 올릴 글 없음');
+}
+let postedOnce = false;
 for (const file of files) for (;;) {
+  if (once && postedOnce) break;
   const q = JSON.parse(readFileSync(file, 'utf8'));
   const next = q.find((x) => !x.posted && !x.skip);
   if (!next) { console.log('큐 끝', file); break; }
@@ -39,4 +65,5 @@ for (const file of files) for (;;) {
   const fresh = JSON.parse(readFileSync(file, 'utf8'));
   Object.assign(fresh.find((x) => x.key === next.key), { posted: new Date().toISOString(), id });
   writeFileSync(file, JSON.stringify(fresh, null, 2) + '\n');
+  postedOnce = true;
 }
