@@ -1,9 +1,8 @@
 name: threads-queue
 # 스레드 예약 글(threads/queue-*.json)을 정한 시각에 올린다. 10분마다 확인(GitHub 예약은 몇 분 늦을 수 있음).
-# 로컬 컴퓨터를 켜 두지 않아도 된다(2026-11-27 대표 「서버에서 올리면 안돼?」).
+# 로컬 컴퓨터를 켜 두지 않아도 된다(2026-11-27 대표 「서버에서 올리면 안돼?」, 12-03 「컴퓨터 꺼도 글이 올라가게」).
+# GitHub 자체 예약(schedule)은 몇 시간씩 밀려서 쓰지 않는다. Supabase pg_cron 'threads-queue'가 10분마다 workflow_dispatch로 깨운다(제시간).
 on:
-  schedule:
-    - cron: '*/10 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
