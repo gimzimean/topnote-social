@@ -1,6 +1,6 @@
 {
  "day": "2026-12-03",
- "collected_at": "2026-12-04T11:13:38.083Z",
+ "collected_at": "2026-12-04T11:19:59.023Z",
  "app": {
   "day": "2026-12-03",
   "signups": 3,
@@ -13,7 +13,7 @@
     "calls_1on1": 24,
     "talk_joins": 5,
     "members_total": {
-     "pending": 62,
+     "pending": 63,
      "approved": 48,
      "rejected": 18
     }
@@ -34,11 +34,11 @@
   "calls_1on1": 24,
   "talk_joins": 5,
   "members_total": {
-   "pending": 62,
+   "pending": 63,
    "approved": 51,
    "rejected": 18
   },
-  "profiles_total": 131,
+  "profiles_total": 132,
   "visits_by_source": {
    "fb": 15,
    "ig": 315,
@@ -207,8 +207,8 @@
  ],
  "meta_cap": {
   "spend_cap": 650000,
-  "spent_since_cap": 404891,
-  "left": 245109
+  "spent_since_cap": 406163,
+  "left": 243837
  },
  "seo": {
   "range": "2026-11-25~2026-12-01",
