@@ -87,7 +87,8 @@
     "topic": "연애",
     "parts": [
       "일요일 저녁만 되면\n갑자기 연애하고 싶어지는 거 나만 그래?"
-    ]
+    ],
+    "image": "threads-img/real/shadow-home.jpg"
   },
   {
     "key": "q-sun-2200-30s",
@@ -120,7 +121,8 @@
     "parts": [
       "퇴근길 지하철\n지금 딱 3분만 누구랑 통화할 수 있다면\n누구랑 하고 싶어?",
       "처음 보는 사람이어도 괜찮다면 비트예요.\n비트, 검증된 사람과 3분 통화 소개팅부터. 프로필 링크에 있어요."
-    ]
+    ],
+    "image": "threads-img/real/subway-window.jpg"
   },
   {
     "key": "q-mon-2200-call",
