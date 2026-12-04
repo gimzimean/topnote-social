@@ -1,20 +1,20 @@
 {
  "day": "2026-12-03",
- "collected_at": "2026-12-03T21:53:52.992Z",
+ "collected_at": "2026-12-04T11:13:38.083Z",
  "app": {
   "day": "2026-12-03",
-  "signups": 7,
+  "signups": 3,
   "approved": 1,
   "by_market": {
    "KR": {
-    "signups": 7,
+    "signups": 3,
     "approved": 1,
-    "onboarded": 7,
+    "onboarded": 3,
     "calls_1on1": 24,
     "talk_joins": 5,
     "members_total": {
-     "pending": 68,
-     "approved": 45,
+     "pending": 62,
+     "approved": 48,
      "rejected": 18
     }
    },
@@ -29,16 +29,16 @@
     }
    }
   },
-  "onboarded": 7,
+  "onboarded": 3,
   "purchases": {},
   "calls_1on1": 24,
   "talk_joins": 5,
   "members_total": {
-   "pending": 68,
-   "approved": 48,
+   "pending": 62,
+   "approved": 51,
    "rejected": 18
   },
-  "profiles_total": 134,
+  "profiles_total": 131,
   "visits_by_source": {
    "fb": 15,
    "ig": 315,
@@ -52,9 +52,9 @@
    "apps.instagram.com": 26
   },
   "signups_by_source": {
-   "meta": 2,
-   "(모름)": 2,
-   "app_store": 3
+   "meta": 1,
+   "(모름)": 1,
+   "app_store": 1
   },
   "installs_by_source": {},
   "store_button_clicks": 0,
@@ -164,6 +164,11 @@
  },
  "threads": [
   {
+   "at": "2026-12-04T03:32:24+0000",
+   "text": "결혼까지 생각하는 연애를 시작하려는 사람에게\n무조건 추천하는 책 3권 (",
+   "error": "insights"
+  },
+  {
    "at": "2026-12-03T13:32:05+0000",
    "text": "크리스마스 데이트 준비할 때 검색하느라 밤새지 마, 이 5개면 돼\n\n1.",
    "error": "insights"
@@ -187,11 +192,6 @@
    "at": "2026-12-03T09:27:59+0000",
    "text": "상상해 보세요.\n12월 24일 저녁, 올해는 약속이 있어요. 3주 전 퇴",
    "error": "insights"
-  },
-  {
-   "at": "2026-12-03T06:07:44+0000",
-   "text": "소개팅만 나가면 대화가 끊기는 사람에게\n무조건 추천하는 책 3권 ( 순서",
-   "error": "insights"
   }
  ],
  "meta_ads": [
@@ -207,11 +207,11 @@
  ],
  "meta_cap": {
   "spend_cap": 650000,
-  "spent_since_cap": 338957,
-  "left": 311043
+  "spent_since_cap": 404891,
+  "left": 245109
  },
  "seo": {
-  "range": "2026-11-24~2026-11-30",
+  "range": "2026-11-25~2026-12-01",
   "kr": {
    "total": {
     "clicks": 0,
