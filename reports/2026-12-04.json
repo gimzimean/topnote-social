@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "collected_at": "2026-12-05T03:46:08.792Z",
+ "collected_at": "2026-12-05T03:53:17.221Z",
  "app": {
   "day": "2026-12-04",
   "signups": 4,
@@ -223,8 +223,8 @@
  ],
  "meta_cap": {
   "spend_cap": 650000,
-  "spent_since_cap": 501308,
-  "left": 148692
+  "spent_since_cap": 501856,
+  "left": 148144
  },
  "seo": {
   "range": "2026-11-26~2026-12-02",
