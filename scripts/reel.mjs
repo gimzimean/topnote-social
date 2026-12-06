@@ -81,7 +81,8 @@ await step('스레드', async () => {
     }
     return (await call(`${t.user_id}/threads_publish`, { creation_id: box.id })).id;
   };
-  const text = caption.replace(/\n*#[^\n]*$/, '').replace('프로필 링크에서 시작해요.', '').trim().slice(0, 500);
+  // THREADS_TEXT: 스레드 말투로 따로 쓴 글 파일(2026-12-06 대표 「스레드 말투로」). 없으면 캡션에서 해시태그만 뺀다.
+  const text = (process.env.THREADS_TEXT ? readFileSync(process.env.THREADS_TEXT, 'utf8') : caption.replace(/\n*#[^\n]*$/, '').replace('프로필 링크에서 시작해요.', '')).trim().slice(0, 500);
   const id = await publish({ media_type: 'VIDEO', video_url: url, text });
   await publish({ media_type: 'TEXT', text: '앱 받기 → https://beet.my/th', reply_to_id: id })
     .catch((e) => console.error(`[스레드] 답글 실패: ${e.message}`));
