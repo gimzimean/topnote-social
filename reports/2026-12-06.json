@@ -1,0 +1,289 @@
+{
+ "day": "2026-12-06",
+ "collected_at": "2026-12-07T03:44:16.086Z",
+ "app": {
+  "day": "2026-12-06",
+  "signups": 11,
+  "approved": 3,
+  "by_market": {
+   "KR": {
+    "signups": 11,
+    "approved": 3,
+    "onboarded": 11,
+    "calls_1on1": 98,
+    "talk_joins": 6,
+    "members_total": {
+     "pending": 80,
+     "approved": 54,
+     "rejected": 18
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 0,
+    "members_total": {
+     "approved": 3
+    }
+   }
+  },
+  "onboarded": 11,
+  "purchases": {},
+  "calls_1on1": 98,
+  "talk_joins": 6,
+  "members_total": {
+   "pending": 80,
+   "approved": 57,
+   "rejected": 18
+  },
+  "profiles_total": 155,
+  "visits_by_source": {
+   "fb": 105,
+   "ig": 364,
+   "th": 34,
+   "yt": 4,
+   "meta": 14,
+   "direct": 91,
+   "tiktok": 1,
+   "threads": 3,
+   "youtube": 4,
+   "facebook": 1,
+   "app_store": 102,
+   "instagram": 1
+  },
+  "signups_by_source": {
+   "meta": 1,
+   "(모름)": 4,
+   "app_store": 6
+  },
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {}
+ },
+ "instagram": {
+  "followers": 21,
+  "posts": 178,
+  "recent": [
+   {
+    "at": "2026-12-06T14:35:38+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "[4편 · 바쁜 남자의 3분] 연애할 시간 없는 남자가, 하루 3분만 비웠더니.",
+    "url": "https://www.instagram.com/reel/DgnFNSuziti/"
+   },
+   {
+    "at": "2026-12-06T14:31:24+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[3편 · 첫 만남] 3분 대화로 고른 사람, 실제로 만나 보니.",
+    "url": "https://www.instagram.com/reel/DgnEuBdhSqj/"
+   },
+   {
+    "at": "2026-12-06T14:27:50+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "[2편 · 그녀의 3분] 눈 높은 33살 여자가, 얼굴도 모르고 3분 통화했더니.",
+    "url": "https://www.instagram.com/reel/DgnET4tSViv/"
+   },
+   {
+    "at": "2026-12-06T14:23:45+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[1편 · 그의 3분] 눈 높은 35살 남자가, 얼굴도 모르고 3분 통화했더니.",
+    "url": "https://www.instagram.com/reel/DgnD1u7hQSQ/"
+   },
+   {
+    "at": "2026-12-01T07:34:00+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "올해 크리스마스, 같이 보낼 사람 찾는 중이라면. 검증된 사람들과 돌아가며 3분씩, 전화 ",
+    "url": "https://www.instagram.com/reel/DgZc-mQhPMZ/"
+   },
+   {
+    "at": "2026-12-01T07:32:37+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "올해 크리스마스, 누구랑 보내요? 사진 말고 목소리로 3분 먼저.",
+    "url": "https://www.instagram.com/reel/DgZc1VhIYMm/"
+   },
+   {
+    "at": "2026-12-01T07:31:02+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "방금 퇴근했는데, 솔크 탈출은 어떻게 해? 누운 채로 3분이면 돼요.",
+    "url": "https://www.instagram.com/reel/DgZco5rR_Jq/"
+   },
+   {
+    "at": "2026-12-01T07:29:24+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연애는 하고 싶은데 집 밖은 싫음. 그래서 씻고 누워서 전화부터, 재밌으면 그때 밖에서.",
+    "url": "https://www.instagram.com/reel/DgZceNkNXuz/"
+   },
+   {
+    "at": "2026-12-01T07:27:43+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "씻고 누워서 3분, 편한 옷 그대로 소개팅. 자기 전에 목소리로 먼저 만나요.",
+    "url": "https://www.instagram.com/reel/DgZcRC0sJea/"
+   },
+   {
+    "at": "2026-12-01T07:26:03+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "바빠서 연애 못 한다는 말, 이제 못 해요. 회의 끝나고 3분, 퇴근길에 소개팅 끝.",
+    "url": "https://www.instagram.com/reel/DgZcEH4hzbo/"
+   },
+   {
+    "at": "2026-12-01T07:23:50+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "퇴근합니다. 집에 갑니다. 가는 길에 소개팅도 합니다. 지하철 기다리며 3분, 집에 닿기 ",
+    "url": "https://www.instagram.com/reel/DgZb0QxpDdX/"
+   },
+   {
+    "at": "2026-11-25T03:42:50+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 2,
+    "title": "셀소 해볼 사람? ",
+    "url": "https://www.instagram.com/reel/DgJlwdTgf1E/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-07T03:31:09+0000",
+   "text": "점심시간에 이거 보는 사람들\n회사에서 연애 얘기 해? 안 해?",
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-06T19:18:54+0000",
+   "text": "이젠 예쁜 여자는 좀 흔한것 같다.",
+   "views": 68,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-06T14:37:32+0000",
+   "text": "3분 통화 연재 4편.\n\n연애할 시간 없다던 남자가\n하루 3분만 비웠더니",
+   "views": 36,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-06T14:33:22+0000",
+   "text": "3분 통화 연재 3편. 둘이 처음 만난 날이에요.\n\n\"생각했던 그대로네요",
+   "views": 31,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-06T14:30:58+0000",
+   "text": "마지막 연애 끝난 지 몇 년 됐어?\n숫자만 적고 가",
+   "views": 75,
+   "likes": 2,
+   "replies": 3,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-06T14:29:07+0000",
+   "text": "3분 통화 연재 2편, 이번엔 그녀 쪽 이야기예요.\n\n생각보다 더 괜찮은",
+   "views": 24,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [
+  {
+   "campaign": "beet_merged_1123",
+   "spend": 190402,
+   "impressions": 3949,
+   "clicks": 71,
+   "ctr": 1.797924,
+   "installs": 0,
+   "link_clicks": 63
+  }
+ ],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 849318,
+  "left": 800682
+ },
+ "seo": {
+  "range": "2026-11-28~2026-12-04",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
