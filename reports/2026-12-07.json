@@ -1,0 +1,284 @@
+{
+ "day": "2026-12-07",
+ "collected_at": "2026-12-08T07:50:19.015Z",
+ "app": {
+  "day": "2026-12-07",
+  "signups": 3,
+  "approved": 0,
+  "by_market": {
+   "KR": {
+    "signups": 3,
+    "approved": 0,
+    "onboarded": 3,
+    "calls_1on1": 14,
+    "talk_joins": 3,
+    "members_total": {
+     "pending": 83,
+     "approved": 49,
+     "rejected": 10
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 0,
+    "members_total": {
+     "approved": 3
+    }
+   }
+  },
+  "onboarded": 3,
+  "purchases": {},
+  "calls_1on1": 14,
+  "talk_joins": 3,
+  "members_total": {
+   "pending": 83,
+   "approved": 52,
+   "rejected": 10
+  },
+  "profiles_total": 145,
+  "visits_by_source": {
+   "fb": 11,
+   "ig": 266,
+   "th": 9,
+   "meta": 3,
+   "direct": 42,
+   "invite": 1,
+   "app_store": 60,
+   "instagram": 2
+  },
+  "signups_by_source": {
+   "(모름)": 2,
+   "app_store": 1
+  },
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {}
+ },
+ "instagram": {
+  "followers": 22,
+  "posts": 180,
+  "recent": [
+   {
+    "at": "2026-12-08T07:40:40+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[숏드라마 1화] 대표님, 이름이 뭐예요? ",
+    "url": "https://www.instagram.com/reel/DgrfS1qAFgx/"
+   },
+   {
+    "at": "2026-12-07T12:53:50+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "[숏드라마 1화] 대표님, 이름이 뭐예요? ",
+    "url": "https://www.instagram.com/reel/DgpeR5Ulv5g/"
+   },
+   {
+    "at": "2026-12-06T14:35:38+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 1,
+    "title": "[4편 · 바쁜 남자의 3분] 연애할 시간 없는 남자가, 하루 3분만 비웠더니.",
+    "url": "https://www.instagram.com/reel/DgnFNSuziti/"
+   },
+   {
+    "at": "2026-12-06T14:31:24+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[3편 · 첫 만남] 3분 대화로 고른 사람, 실제로 만나 보니.",
+    "url": "https://www.instagram.com/reel/DgnEuBdhSqj/"
+   },
+   {
+    "at": "2026-12-06T14:27:50+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 1,
+    "title": "[2편 · 그녀의 3분] 눈 높은 33살 여자가, 얼굴도 모르고 3분 통화했더니.",
+    "url": "https://www.instagram.com/reel/DgnET4tSViv/"
+   },
+   {
+    "at": "2026-12-06T14:23:45+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[1편 · 그의 3분] 눈 높은 35살 남자가, 얼굴도 모르고 3분 통화했더니.",
+    "url": "https://www.instagram.com/reel/DgnD1u7hQSQ/"
+   },
+   {
+    "at": "2026-12-01T07:34:00+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "올해 크리스마스, 같이 보낼 사람 찾는 중이라면. 검증된 사람들과 돌아가며 3분씩, 전화 ",
+    "url": "https://www.instagram.com/reel/DgZc-mQhPMZ/"
+   },
+   {
+    "at": "2026-12-01T07:32:37+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "올해 크리스마스, 누구랑 보내요? 사진 말고 목소리로 3분 먼저.",
+    "url": "https://www.instagram.com/reel/DgZc1VhIYMm/"
+   },
+   {
+    "at": "2026-12-01T07:31:02+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "방금 퇴근했는데, 솔크 탈출은 어떻게 해? 누운 채로 3분이면 돼요.",
+    "url": "https://www.instagram.com/reel/DgZco5rR_Jq/"
+   },
+   {
+    "at": "2026-12-01T07:29:24+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연애는 하고 싶은데 집 밖은 싫음. 그래서 씻고 누워서 전화부터, 재밌으면 그때 밖에서.",
+    "url": "https://www.instagram.com/reel/DgZceNkNXuz/"
+   },
+   {
+    "at": "2026-12-01T07:27:43+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "씻고 누워서 3분, 편한 옷 그대로 소개팅. 자기 전에 목소리로 먼저 만나요.",
+    "url": "https://www.instagram.com/reel/DgZcRC0sJea/"
+   },
+   {
+    "at": "2026-12-01T07:26:03+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "바빠서 연애 못 한다는 말, 이제 못 해요. 회의 끝나고 3분, 퇴근길에 소개팅 끝.",
+    "url": "https://www.instagram.com/reel/DgZcEH4hzbo/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-08T03:31:07+0000",
+   "text": "소개팅 상대 프로필에서\n제일 먼저 보는 거 하나만 꼽아 봐",
+   "views": 75,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-07T14:31:12+0000",
+   "text": "크리스마스까지 딱 18일 남았다\n다들 계획 있어?",
+   "views": 12,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-07T13:01:03+0000",
+   "text": "썸 타는 사람한테\n먼저 전화해 본 적 있어?\n\n결과는?",
+   "views": 54,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-07T12:55:46+0000",
+   "text": "숏드라마 1화 올려요.\n\n모두가 대표님이라 부르는 남자가\n얼굴도 모르는 ",
+   "views": 19,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-07T11:41:27+0000",
+   "text": "갑자기 드는 생각인데,\n2027년에는 영포티 관리잘된 남자가 좀 유행할거",
+   "views": 115,
+   "likes": 1,
+   "replies": 2,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-07T11:01:04+0000",
+   "text": "전문직 소개팅 앱 고를 때 이 3개만 보면 돼 ( 저장해둬 )\n\n1. 미",
+   "views": 34,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [
+  {
+   "campaign": "beet_merged_1123",
+   "spend": 131445,
+   "impressions": 2878,
+   "clicks": 54,
+   "ctr": 1.876303,
+   "installs": 0,
+   "link_clicks": 46
+  }
+ ],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 973340,
+  "left": 676660
+ },
+ "seo": {
+  "range": "2026-11-29~2026-12-05",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
