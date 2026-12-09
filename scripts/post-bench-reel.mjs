@@ -26,7 +26,7 @@ if (!process.argv.includes('--threads-only')) {
   }
   const mid = (await call(`${t.user_id}/media_publish`, { creation_id: box.id })).id;
   console.log('[instagram]', mid);
-  await call(`${mid}/comments`, { message: cfg.comment }).catch((e) => console.error('[instagram] 댓글 실패', e.message));
+  if (cfg.comment) await call(`${mid}/comments`, { message: cfg.comment }).catch((e) => console.error('[instagram] 댓글 실패', e.message));
   // --story: 같은 영상을 스토리에도(2026-11-13 대표 「피드·스토리·스레드 한 번에」).
   if (process.argv.includes('--story')) {
     try {
