@@ -1,3 +1,6 @@
 node_modules/
 ai-reels/src/
 ai-reels/us/
+.tiktok-web-profile/
+.tiktok-web-account.json
+logs-tiktok-web.png

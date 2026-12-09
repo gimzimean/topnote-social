@@ -1,6 +1,6 @@
 // 스토어 새 후기 자동 게시(2026-12-09 대표 「리뷰 자동으로 올리게 예약 걸어줘」).
 // 앱스토어·플레이 ★4~5 새 후기 → 사람 장면 위에 후기 글(스토리 1080×1920 · 피드 1080×1350)
-// → 인스타 스토리 + 인스타 피드 + 틱톡 사진(초안·나만 보기, 공개는 대표가).
+// → 인스타 스토리 + 인스타 피드 + 틱톡(전용 브라우저로 공개 게시, 안 되면 받은 편지함 초안).
 // 이미 올린 후기는 docs/reviews/posted.json. 외부 문구 검사(탑노트·무료·금액 등)에 걸리는 후기는 건너뛴다.
 // 작업 스케줄러 BeetReviewAuto(매일 19:30) → scripts/review-auto.vbs. 수동: node scripts/review-auto.mjs [--dry]
 import { createRequire } from 'node:module';
@@ -12,6 +12,7 @@ import { tmpdir } from 'node:os';
 import { loadLocalEnv, loadTokens } from './tokens.mjs';
 import { postToTiktok } from './tiktok.mjs';
 import { tiktokCaption } from './tiktok-caption.mjs';
+import { uploadTiktokVideo, imageToTiktokVideo } from './tiktok-web.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const dry = process.argv.includes('--dry');
@@ -116,7 +117,11 @@ for (const { r, key, q, a } of done) {
   const caption = `${r.store} 실제 후기 ${'★'.repeat(r.rating)}\n“${q}”${a ? `\n${a}` : ''}\n\n사진 말고 목소리로 먼저. 전자서명으로 검증된 전문직·사업가·대기업과 3분 통화.\n말이 통하면 그때 사진, 둘 다 원하면 번호.\n\n비트 — 검증된 사람과 3분 통화 소개팅부터.\n👉 프로필 링크 beet.my/ig\n\n#전화소개팅 #소개팅앱 #솔크탈출 #비트`;
   try { log('인스타 스토리', r.id, await publish({ media_type: 'STORIES', image_url: url(key, 'story') })); } catch (e) { log('스토리 실패', r.id, e.message.slice(0, 200)); }
   try { log('인스타 피드', r.id, await publish({ image_url: url(key, 'feed'), caption })); } catch (e) { log('피드 실패', r.id, e.message.slice(0, 200)); }
-  try { await postToTiktok(tokens, { kind: 'photo', urls: [url(key, 'feed')], caption: tiktokCaption(caption, { seed: `후기 ${key}` }), title: `${r.store} 후기 ${'★'.repeat(r.rating)}`, name: `review-${key}`, cover: url(key, 'feed') }); log('틱톡', r.id); } catch (e) { log('틱톡 실패', r.id, e.message.slice(0, 200)); }
+  // 틱톡: 전용 브라우저로 공개 게시(12/9) → 실패하면 예전처럼 받은 편지함 초안
+  const ttCap = tiktokCaption(caption, { seed: `후기 ${key}` });
+  try { const mp4 = imageToTiktokVideo(resolve(dir, `${key}-story.jpg`), resolve(tmpdir(), `tt-${key}.mp4`), posted.length); log('틱톡 웹', r.id, JSON.stringify(await uploadTiktokVideo(mp4, ttCap))); }
+  catch (e) { log('틱톡 웹 실패', r.id, e.message.slice(0, 200));
+    try { await postToTiktok(tokens, { kind: 'photo', urls: [url(key, 'feed')], caption: ttCap, title: `${r.store} 후기 ${'★'.repeat(r.rating)}`, name: `review-${key}`, cover: url(key, 'feed') }); log('틱톡 초안', r.id); } catch (e2) { log('틱톡 실패', r.id, e2.message.slice(0, 200)); } }
   posted.push(r.id);
 }
 writeFileSync(stateFile, JSON.stringify(posted, null, 1));
