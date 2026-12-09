@@ -1,0 +1,284 @@
+{
+ "day": "2026-12-08",
+ "collected_at": "2026-12-09T06:58:54.465Z",
+ "app": {
+  "day": "2026-12-08",
+  "signups": 3,
+  "approved": 0,
+  "by_market": {
+   "KR": {
+    "signups": 3,
+    "approved": 0,
+    "onboarded": 3,
+    "calls_1on1": 5,
+    "talk_joins": 1,
+    "members_total": {
+     "pending": 87,
+     "approved": 49,
+     "rejected": 8
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 0,
+    "members_total": {
+     "approved": 3
+    }
+   }
+  },
+  "onboarded": 3,
+  "purchases": {},
+  "calls_1on1": 5,
+  "talk_joins": 1,
+  "members_total": {
+   "pending": 87,
+   "approved": 52,
+   "rejected": 8
+  },
+  "profiles_total": 147,
+  "visits_by_source": {
+   "ig": 198,
+   "th": 4,
+   "direct": 24,
+   "tiktok": 2,
+   "threads": 1,
+   "facebook": 34,
+   "app_store": 41,
+   "instagram": 1
+  },
+  "signups_by_source": {
+   "(모름)": 2,
+   "app_store": 1
+  },
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {}
+ },
+ "instagram": {
+  "followers": 22,
+  "posts": 181,
+  "recent": [
+   {
+    "at": "2026-12-09T06:38:31+0000",
+    "type": "IMAGE",
+    "likes": 0,
+    "comments": 0,
+    "title": "앱스토어 실제 후기 ★★★★★ “아니 여길 이제야 알게 되다뇨ㅠ 이 어플 미쳤자나요!!”",
+    "url": "https://www.instagram.com/p/Dgt9BqwGIHf/"
+   },
+   {
+    "at": "2026-12-09T04:33:24+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[숏드라마 2화] 대표님, 이름이 뭐예요? ",
+    "url": "https://www.instagram.com/reel/Dgtuog9NUWU/"
+   },
+   {
+    "at": "2026-12-08T07:40:40+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[숏드라마 1화] 대표님, 이름이 뭐예요? ",
+    "url": "https://www.instagram.com/reel/DgrfS1qAFgx/"
+   },
+   {
+    "at": "2026-12-06T14:35:38+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 1,
+    "title": "[4편 · 바쁜 남자의 3분] 연애할 시간 없는 남자가, 하루 3분만 비웠더니.",
+    "url": "https://www.instagram.com/reel/DgnFNSuziti/"
+   },
+   {
+    "at": "2026-12-06T14:31:24+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[3편 · 첫 만남] 3분 대화로 고른 사람, 실제로 만나 보니.",
+    "url": "https://www.instagram.com/reel/DgnEuBdhSqj/"
+   },
+   {
+    "at": "2026-12-06T14:27:50+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 1,
+    "title": "[2편 · 그녀의 3분] 눈 높은 33살 여자가, 얼굴도 모르고 3분 통화했더니.",
+    "url": "https://www.instagram.com/reel/DgnET4tSViv/"
+   },
+   {
+    "at": "2026-12-06T14:23:45+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "[1편 · 그의 3분] 눈 높은 35살 남자가, 얼굴도 모르고 3분 통화했더니.",
+    "url": "https://www.instagram.com/reel/DgnD1u7hQSQ/"
+   },
+   {
+    "at": "2026-12-01T07:34:00+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "올해 크리스마스, 같이 보낼 사람 찾는 중이라면. 검증된 사람들과 돌아가며 3분씩, 전화 ",
+    "url": "https://www.instagram.com/reel/DgZc-mQhPMZ/"
+   },
+   {
+    "at": "2026-12-01T07:32:37+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "올해 크리스마스, 누구랑 보내요? 사진 말고 목소리로 3분 먼저.",
+    "url": "https://www.instagram.com/reel/DgZc1VhIYMm/"
+   },
+   {
+    "at": "2026-12-01T07:31:02+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "방금 퇴근했는데, 솔크 탈출은 어떻게 해? 누운 채로 3분이면 돼요.",
+    "url": "https://www.instagram.com/reel/DgZco5rR_Jq/"
+   },
+   {
+    "at": "2026-12-01T07:29:24+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연애는 하고 싶은데 집 밖은 싫음. 그래서 씻고 누워서 전화부터, 재밌으면 그때 밖에서.",
+    "url": "https://www.instagram.com/reel/DgZceNkNXuz/"
+   },
+   {
+    "at": "2026-12-01T07:27:43+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "씻고 누워서 3분, 편한 옷 그대로 소개팅. 자기 전에 목소리로 먼저 만나요.",
+    "url": "https://www.instagram.com/reel/DgZcRC0sJea/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-09T04:34:24+0000",
+   "text": "숏드라마 2화 올려요.\n\n\"그냥 회사 다닌다면서요.\"\n\"다니는 거 맞아요",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-09T03:31:11+0000",
+   "text": "스레드에 '크리스마스 남친 구함' 글 진짜 많더라\n댓글로 고르는 것보다 ",
+   "views": 70,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-08T23:01:32+0000",
+   "text": "밤에 통화 소개팅만 따로 열리는 시간을 만들려고 해요. 의견 부탁드려요 ",
+   "views": 7,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-08T15:01:40+0000",
+   "text": "연애 쉬는 중인 사람 vs 연애 포기한 사람\n너는 어느 쪽?",
+   "views": 56,
+   "likes": 2,
+   "replies": 4,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-08T14:51:12+0000",
+   "text": "결혼한 친구들한테 어떻게 만났냐고 물어보면\n제일 많이 나오는 답이 뭐야?",
+   "views": 83,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-08T12:01:09+0000",
+   "text": "크리스마스까지 17일.\n지금부터 사진 넘기기 시작하면 늦어. 목소리로 3",
+   "views": 75,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [
+  {
+   "campaign": "beet_merged_1123",
+   "spend": 95055,
+   "impressions": 2055,
+   "clicks": 36,
+   "ctr": 1.751825,
+   "installs": 0,
+   "link_clicks": 32
+  }
+ ],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 1077601,
+  "left": 572399
+ },
+ "seo": {
+  "range": "2026-11-30~2026-12-06",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
