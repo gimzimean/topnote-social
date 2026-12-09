@@ -1,6 +1,6 @@
 // 틱톡 웹 업로드(2026-12-09 대표 「브라우저로 해줘」): 앱 심사 없이 공개 게시.
 // 평소 크롬(대표 개인 틱톡)과 따로 쓰는 전용 프로필에 비트 틱톡 계정을 대표가 한 번 로그인해 둔다.
-//   로그인:  node scripts/tiktok-web.mjs login      → 창이 뜨면 비트 틱톡으로 로그인(최대 15분 기다림)
+//   로그인:  node scripts/tiktok-web.mjs login      → 창이 뜨면 비트 틱톡으로 로그인(최대 1시간 기다림)
 //   확인:    node scripts/tiktok-web.mjs whoami
 //   시험:    node scripts/tiktok-web.mjs dry <영상.mp4> "글"   → 올리기 버튼 누르기 직전까지만
 // 다른 스크립트에서: import { uploadTiktokVideo, imageToTiktokVideo } from './tiktok-web.mjs'
@@ -26,8 +26,14 @@ async function accountOf(ctx) {
   const page = ctx.pages()[0] ?? await ctx.newPage();
   const res = await page.request.get('https://www.tiktok.com/passport/web/account/info/?aid=1988');
   const j = await res.json().catch(() => ({}));
-  return j?.data?.username ? { username: j.data.username, name: j.data.screen_name ?? '' } : null;
+  if (j?.data?.username) return { username: j.data.username, name: j.data.screen_name ?? '' };
+  // 위 주소가 막히면: 로그인 쿠키가 있을 때 /profile 이 /@아이디 로 넘어가는 것으로 확인
+  if (!(await ctx.cookies('https://www.tiktok.com')).some((c) => c.name === 'sessionid' && c.value)) return null;
+  const p2 = await ctx.newPage();
+  try { await p2.goto('https://www.tiktok.com/profile', { waitUntil: 'domcontentloaded', timeout: 30000 }); await wait(4000); const m = p2.url().match(/\/@([\w.]+)/); return m ? { username: m[1], name: '' } : null; }
+  catch { return null; } finally { await p2.close(); }
 }
+export const hasSession = async (ctx) => (await ctx.cookies('https://www.tiktok.com')).some((c) => c.name === 'sessionid' && c.value);
 
 // 후기 그림(9:16) → 8초 영상(천천히 당김 + 우리 곡). 틱톡 웹은 영상 올리기가 가장 안정적.
 export function imageToTiktokVideo(jpg, out, seed = 0) {
@@ -86,8 +92,10 @@ if (cmd === 'login') {
   const page = ctx.pages()[0] ?? await ctx.newPage();
   await page.goto('https://www.tiktok.com/login');
   let who = null;
-  for (let k = 0; k < 300 && !who; k++) { await wait(3000); who = await accountOf(ctx).catch(() => null); }
-  if (who) { writeFileSync(ACCOUNT, JSON.stringify(who)); console.log('로그인됨:', who.username, who.name); } else console.log('로그인 안 됨(15분 지남)');
+  // 로그인 쿠키가 생길 때까지(최대 1시간) 기다린 뒤 아이디 확인 — 로그인 도중 페이지를 건드리지 않는다
+  for (let k = 0; k < 1200 && !(await hasSession(ctx).catch(() => false)); k++) await wait(3000);
+  for (let k = 0; k < 5 && !who; k++) { await wait(3000); who = await accountOf(ctx).catch(() => null); }
+  if (who) { writeFileSync(ACCOUNT, JSON.stringify(who)); console.log('로그인됨:', who.username, who.name); } else console.log('로그인 안 됨(1시간 지남)');
   await wait(2000); await ctx.close();
 } else if (cmd === 'whoami') {
   const ctx = await open(false); console.log(await accountOf(ctx)); await ctx.close();
