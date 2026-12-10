@@ -64,6 +64,17 @@ await step('릴스', async () => {
 });
 await step('스토리', () => igPublish({ media_type: 'STORIES', video_url: url }));
 
+// ── 페이스북 페이지(비트 BEET): 같은 영상 + 캡션 (2026-12-10 대표 「모든 채널에 무조건」) ──
+// 키: C:/zzend-keys/beet-fb-page-system-token.txt(시스템 사용자 · pages_manage_posts) 또는 환경변수 FB_SYSTEM_TOKEN.
+await step('페이스북', async () => {
+  const FBP = '1422292240966368', G = 'https://graph.facebook.com/v23.0';
+  let sys = process.env.FB_SYSTEM_TOKEN;
+  if (!sys) { try { sys = readFileSync('C:/zzend-keys/beet-fb-page-system-token.txt', 'utf8').trim(); } catch { return '키 없음 · 건너뜀'; } }
+  const page = await json(await fetch(`${G}/${FBP}?fields=access_token&access_token=${sys}`));
+  const r = await json(await fetch(`${G}/${FBP}/videos`, { method: 'POST', body: new URLSearchParams({ file_url: url, description: caption, access_token: page.access_token }) }));
+  return r.id;
+});
+
 // ── 스레드: 해시태그 뺀 글(500자) + 스레드 전용 주소 ──
 await step('스레드', async () => {
   const t = tokens.threads;
