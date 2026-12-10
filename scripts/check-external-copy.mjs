@@ -7,7 +7,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-export const TAGLINE = '검증된 사람과 3분 통화 소개팅부터';
+export const TAGLINE = '검증된 사람과 3분 대화부터';
 
 // [정규식, 이유] — 이유는 지금 기준(docs/지금_기준.md 맨 위)과 대표 지시.
 const RULES = [
