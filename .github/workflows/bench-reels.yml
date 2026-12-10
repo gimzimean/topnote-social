@@ -23,6 +23,7 @@ jobs:
         if: always()
         env:
           TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+          FB_SYSTEM_TOKEN: ${{ secrets.FB_SYSTEM_TOKEN }}
         run: node scripts/list-queue.mjs
       - name: 올린 기록·새 토큰 저장
         if: always()
