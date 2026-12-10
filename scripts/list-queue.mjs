@@ -22,7 +22,8 @@ const capFile = resolve(root, 'ai-reels/list', `${next.id}.txt`);
 const problems = checkExternalCopy(readFileSync(capFile, 'utf8'), { where: next.id });
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 // GitHub Pages가 용량(1GB) 넘어 배포가 자주 실패해서(2026-12-10) jsDelivr로 같은 파일을 받는다.
-const base = 'https://cdn.jsdelivr.net/gh/gimzimean/topnote-social@main/docs/ai-reels';
+const ref = process.env.GITHUB_SHA ?? execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root }).toString().trim(); // 같은 이름 파일을 고쳐도 옛 캐시가 안 나오게 커밋 고정
+const base = `https://cdn.jsdelivr.net/gh/gimzimean/topnote-social@${ref}/docs/ai-reels`;
 // 영상·표지 주소가 아직 안 열리면(페이지 배포 전) 기록 없이 다음 시간대로 미룬다.
 for (const u of [`${base}/${next.id}.mp4`, `${base}/${next.id}-cover.jpg`]) {
   const h = await fetch(u, { method: 'HEAD' }).catch(() => null);
