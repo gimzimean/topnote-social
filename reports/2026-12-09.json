@@ -1,0 +1,284 @@
+{
+ "day": "2026-12-09",
+ "collected_at": "2026-12-10T10:40:19.072Z",
+ "app": {
+  "day": "2026-12-09",
+  "signups": 5,
+  "approved": 1,
+  "by_market": {
+   "KR": {
+    "signups": 5,
+    "approved": 1,
+    "onboarded": 5,
+    "calls_1on1": 16,
+    "talk_joins": 4,
+    "members_total": {
+     "pending": 94,
+     "approved": 50,
+     "rejected": 9
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 2,
+    "members_total": {
+     "approved": 3
+    }
+   }
+  },
+  "onboarded": 5,
+  "purchases": {},
+  "calls_1on1": 16,
+  "talk_joins": 6,
+  "members_total": {
+   "pending": 94,
+   "approved": 53,
+   "rejected": 9
+  },
+  "profiles_total": 156,
+  "visits_by_source": {
+   "fb": 10,
+   "ig": 290,
+   "th": 36,
+   "direct": 61,
+   "tiktok": 2,
+   "threads": 2,
+   "app_store": 102,
+   "instagram": 6
+  },
+  "signups_by_source": {
+   "(모름)": 4,
+   "app_store": 1
+  },
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {}
+ },
+ "instagram": {
+  "followers": 23,
+  "posts": 200,
+  "recent": [
+   {
+    "at": "2026-12-10T05:45:59+0000",
+    "type": "CAROUSEL_ALBUM",
+    "likes": 0,
+    "comments": 0,
+    "title": "일에서는 결정이 제일 빠른데, 연애에서는 제일 늦는 사람들.",
+    "url": "https://www.instagram.com/p/Dgwb0uVHLRf/"
+   },
+   {
+    "at": "2026-12-10T05:29:27+0000",
+    "type": "CAROUSEL_ALBUM",
+    "likes": 0,
+    "comments": 0,
+    "title": "일에서는 결정이 제일 빠른데, 연애에서는 제일 늦는 사람들.",
+    "url": "https://www.instagram.com/p/DgwZ7oJnIVb/"
+   },
+   {
+    "at": "2026-12-09T13:45:58+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 0,
+    "title": "한 해를 끝내는 성공한 남자들의 방식 5가지 ",
+    "url": "https://www.instagram.com/reel/Dgut5_jq8mW/"
+   },
+   {
+    "at": "2026-12-09T13:44:17+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 0,
+    "title": "성공한 남자가 결혼 상대에게 진짜 원하는 것 5가지 (조건 아님) ",
+    "url": "https://www.instagram.com/reel/DgutuXisOsL/"
+   },
+   {
+    "at": "2026-12-09T13:43:44+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 0,
+    "title": "성공한 남자가 30대 후반까지 혼자인 진짜 이유 (눈 높아서 아님) ",
+    "url": "https://www.instagram.com/reel/DgutquEhk_f/"
+   },
+   {
+    "at": "2026-12-09T13:43:13+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 0,
+    "title": "스펙 좋은 남자가 소개팅에서 제일 먼저 보는 것 5가지 (외모 아님) ",
+    "url": "https://www.instagram.com/reel/Dgutl7dBj4h/"
+   },
+   {
+    "at": "2026-12-09T13:42:34+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 0,
+    "title": "돈을 많이 벌수록 연애가 어려워지는 불편한 진실 5가지 (바빠서 아님) ",
+    "url": "https://www.instagram.com/reel/DguthMYq1_A/"
+   },
+   {
+    "at": "2026-12-09T13:41:53+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 0,
+    "title": "성공한 남자들이 끝까지 안 버리는 습관 5가지 ",
+    "url": "https://www.instagram.com/reel/DgutchrgNAX/"
+   },
+   {
+    "at": "2026-12-09T13:40:40+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 0,
+    "title": "성공하면 여자 만나기 쉬워진다? 반은 맞고 반은 틀리다 ",
+    "url": "https://www.instagram.com/reel/DgutTe2J7_g/"
+   },
+   {
+    "at": "2026-12-09T13:40:02+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 0,
+    "title": "성공한 남자들이 하루를 쓰는 방식 5가지 ",
+    "url": "https://www.instagram.com/reel/DgutO1AhIf9/"
+   },
+   {
+    "at": "2026-12-09T13:39:26+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 0,
+    "title": "지금 '대표님' 소리 듣는 남자들의 중고등학생 시절 5가지 ",
+    "url": "https://www.instagram.com/reel/DgutKdASX_U/"
+   },
+   {
+    "at": "2026-12-09T13:38:49+0000",
+    "type": "VIDEO",
+    "likes": 3,
+    "comments": 0,
+    "title": "성공한 남자가 아무나 안 만나는 이유 10가지 ",
+    "url": "https://www.instagram.com/reel/DgutGBozklC/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-10T09:31:25+0000",
+   "text": "성공한 남자들의 공통점 5가지\n\n1. 결정이 빠르다. 대신 끝까지 책임진",
+   "views": 81,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-10T08:41:44+0000",
+   "text": "오ㅓ 잠시만…\n나 데이트하는 방법 까먹었어……..",
+   "views": 17,
+   "likes": 2,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-10T06:21:43+0000",
+   "text": "너 정말 연애를 하려고 제대로 노력했어? \n\n일론머스크도 로켓발사하는데 ",
+   "views": 12,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-10T05:30:22+0000",
+   "text": "연봉 높은 남자들이 소개팅에서 제일 먼저 식는 순간\n\n직업 질문 나올 때",
+   "views": 15,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-10T03:31:29+0000",
+   "text": "크리스마스 전에 소개팅 잘 되는 사람들 특징 3개 ( 저장해둬 )\n\n1.",
+   "views": 27,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-09T12:31:10+0000",
+   "text": "크리스마스 D-16.\n지금 시작하면 첫 대화 → 애프터 → 크리스마스, ",
+   "views": 38,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [
+  {
+   "campaign": "beet_merged_1123",
+   "spend": 129701,
+   "impressions": 2894,
+   "clicks": 61,
+   "ctr": 2.107809,
+   "installs": 0,
+   "link_clicks": 48
+  }
+ ],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 1266790,
+  "left": 383210
+ },
+ "seo": {
+  "range": "2026-12-01~2026-12-07",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
