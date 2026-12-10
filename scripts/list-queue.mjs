@@ -22,6 +22,11 @@ const capFile = resolve(root, 'ai-reels/list', `${next.id}.txt`);
 const problems = checkExternalCopy(readFileSync(capFile, 'utf8'), { where: next.id });
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 const base = 'https://gimzimean.github.io/topnote-social/ai-reels';
+// 영상·표지 주소가 아직 안 열리면(페이지 배포 전) 기록 없이 다음 시간대로 미룬다.
+for (const u of [`${base}/${next.id}.mp4`, `${base}/${next.id}-cover.jpg`]) {
+  const h = await fetch(u, { method: 'HEAD' }).catch(() => null);
+  if (!h?.ok) { console.log('주소가 아직 안 열림 · 다음에', u); process.exit(0); }
+}
 // 기록을 먼저 남긴다: 한 곳(틱톡 등)만 실패해도 릴스를 두 번 올리지 않게, 실패해도 되돌리지 않는다.
 state.list_posted.push(next.id); state.list_last_slot = slot;
 writeFileSync(statePath, JSON.stringify(state, null, 1) + '\n');
