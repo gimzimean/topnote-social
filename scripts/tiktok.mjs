@@ -48,12 +48,21 @@ async function waitFor(call, publish_id, tries = 100) {
 export async function postToTiktok(tokens, { kind, urls, caption, title, name, cover }) {
   const call = await client(tokens);
   const mode = { direct: 'public', upload: 'inbox' }[process.env.TIKTOK_MODE] ?? process.env.TIKTOK_MODE ?? 'private';
+  // 틱톡은 확인된 도메인(gimzimean.github.io)에서만 PULL_FROM_URL을 받는다. 다른 주소(jsDelivr 등)면 파일을 받아서 직접 올린다(2026-12-10).
+  const pull = /^https:\/\/gimzimean\.github\.io\//.test(urls[0]);
+  const bytes = kind === 'video' && !pull ? Buffer.from(await (await fetch(urls[0])).arrayBuffer()) : null;
+  const upload = async (r) => {
+    if (!bytes) return r;
+    const up = await fetch(r.data.upload_url, { method: 'PUT', headers: { 'Content-Type': 'video/mp4', 'Content-Length': String(bytes.length), 'Content-Range': `bytes 0-${bytes.length - 1}/${bytes.length}` }, body: bytes });
+    if (!up.ok) throw new Error(`틱톡 파일 올리기 실패 ${up.status} ${(await up.text()).slice(0, 200)}`);
+    return r;
+  };
   const source = kind === 'video'
-    ? { source: 'PULL_FROM_URL', video_url: urls[0] }
+    ? (bytes ? { source: 'FILE_UPLOAD', video_size: bytes.length, chunk_size: bytes.length, total_chunk_count: 1 } : { source: 'PULL_FROM_URL', video_url: urls[0] })
     : { source: 'PULL_FROM_URL', photo_cover_index: 0, photo_images: urls };
   const inbox = async () => {
     const r = kind === 'video'
-      ? await call('post/publish/inbox/video/init/', { source_info: source })
+      ? await upload(await call('post/publish/inbox/video/init/', { source_info: source }))
       : await call('post/publish/content/init/', { post_info: { title: (title ?? '').slice(0, 90), description: caption.slice(0, 4000), auto_add_music: true }, media_type: 'PHOTO', post_mode: 'MEDIA_UPLOAD', source_info: source });
     const st = await waitFor(call, r.data.publish_id);
     saveTiktokCaption({ id: name, publishId: r.data.publish_id, caption, cover, mode: kind === 'photo' ? 'inbox-caption' : 'inbox' });
@@ -68,7 +77,7 @@ export async function postToTiktok(tokens, { kind, urls, caption, title, name, c
     if (!opts.includes(privacy)) throw new Error(`공개 범위 ${privacy} 를 쓸 수 없어요 (허용: ${opts.join(',')})`);
     const common = { privacy_level: privacy, disable_comment: false };
     const r = kind === 'video'
-      ? await call('post/publish/video/init/', { post_info: { ...common, title: caption.slice(0, 2200), disable_duet: false, disable_stitch: false, video_cover_timestamp_ms: 1000 }, source_info: source })
+      ? await upload(await call('post/publish/video/init/', { post_info: { ...common, title: caption.slice(0, 2200), disable_duet: false, disable_stitch: false, video_cover_timestamp_ms: 1000 }, source_info: source }))
       : await call('post/publish/content/init/', { post_info: { ...common, title: (title ?? '').slice(0, 90), description: caption.slice(0, 4000), auto_add_music: true }, media_type: 'PHOTO', post_mode: 'DIRECT_POST', source_info: source });
     publish_id = r.data.publish_id;
   } catch (e) {
