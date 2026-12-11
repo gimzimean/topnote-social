@@ -60,6 +60,20 @@ for (const file of files) for (;;) {
   if (bad.length) { console.error('[검사 걸림 · 안 올림]', bad.join(' / ')); const f2 = JSON.parse(readFileSync(file, 'utf8')); Object.assign(f2.find((x) => x.key === next.key), { skip: true, blocked: bad }); writeFileSync(file, JSON.stringify(f2, null, 2) + '\n'); continue; }
   // "image": "threads-img/파일.jpg" 이 있으면 원글에 사진(공개 사이트 docs/ 아래 주소)을 붙인다.
   // "video": "reels/…/파일.mp4" 이 있으면 원글에 영상(2026-12-01 대표 「스레드에도 올려줘」).
+  // 2026-12-11: 기록 저장(push)이 실패하면 다음 실행 때 같은 글을 또 올렸다(12/10 「크리스마스 파티」 21:31·21:41 두 번).
+  // 올리기 전에 최근 내 글에 같은 첫 줄이 있으면 올리지 않고 그 글을 올린 것으로 적는다.
+  try {
+    const mine = await json(await fetch(`${TH}/me/threads?fields=id,text,timestamp&limit=30&access_token=${t.access_token}`));
+    const head = next.parts[0].slice(0, 40);
+    const dup = (mine.data ?? []).find((p) => (p.text ?? '').startsWith(head) && Date.now() - new Date(p.timestamp).getTime() < 3 * 86400e3);
+    if (dup) {
+      console.log('[이미 올라가 있음 · 기록만]', next.key, dup.id);
+      const f3 = JSON.parse(readFileSync(file, 'utf8'));
+      Object.assign(f3.find((x) => x.key === next.key), { posted: dup.timestamp, id: dup.id });
+      writeFileSync(file, JSON.stringify(f3, null, 2) + '\n');
+      continue;
+    }
+  } catch (e) { console.error('[중복 확인 실패 · 안 올림]', e.message); break; }
   const media = next.video ? { media_type: 'VIDEO', video_url: `https://gimzimean.github.io/topnote-social/${next.video}` } : next.image ? { media_type: 'IMAGE', image_url: `https://gimzimean.github.io/topnote-social/${next.image}` } : { media_type: 'TEXT' };
   const id = await publish({ ...media, text: next.parts[0].slice(0, 500), topic_tag: next.topic });
   console.log('[원글]', next.key, id);

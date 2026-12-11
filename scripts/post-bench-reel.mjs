@@ -1,6 +1,7 @@
 // 벤치마킹 릴스 한 편을 인스타 릴스(+첫 댓글) · 스레드 영상(+링크 답글)으로 바로 올린다.
 // 사용: node scripts/post-bench-reel.mjs <id> <설정.json>  (설정의 caption · threads · comment 사용)
 import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { loadLocalEnv, loadTokens, saveTokens } from './tokens.mjs';
 import { withKeywords } from './keywords.mjs';
 loadLocalEnv();
@@ -9,8 +10,12 @@ const cfg = JSON.parse(readFileSync(cfgPath, 'utf8'));
 const tokens = loadTokens();
 const json = async (r) => { const b = await r.json(); if (!r.ok || b.error) throw new Error(`${r.status} ${JSON.stringify(b.error ?? b)}`); return b; };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const video = `https://gimzimean.github.io/topnote-social/ai-reels/${id}.mp4`;
-const cover = `https://gimzimean.github.io/topnote-social/ai-reels/${id}-cover.jpg`;
+// GitHub Pages가 용량(1GB)을 넘어 배포가 실패해서(2026-12-10) list-queue처럼 jsDelivr(커밋 고정)로 받는다(2026-12-11).
+const ref = process.env.GITHUB_SHA ?? execFileSync('git', ['rev-parse', 'HEAD'], { cwd: new URL('..', import.meta.url) }).toString().trim();
+const base = `https://cdn.jsdelivr.net/gh/gimzimean/topnote-social@${ref}/docs/ai-reels`;
+const video = `${base}/${id}.mp4`;
+const cover = `${base}/${id}-cover.jpg`;
+for (const u of [video, cover]) { const h = await fetch(u, { method: 'HEAD' }).catch(() => null); if (!h?.ok) { console.error('영상 주소가 안 열림', u); process.exit(1); } }
 
 if (!process.argv.includes('--threads-only')) {
   const t = tokens.instagram;
