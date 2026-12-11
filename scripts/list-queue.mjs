@@ -26,7 +26,9 @@ const ref = process.env.GITHUB_SHA ?? execFileSync('git', ['rev-parse', 'HEAD'],
 const base = `https://cdn.jsdelivr.net/gh/gimzimean/topnote-social@${ref}/docs/ai-reels`;
 // 영상·표지 주소가 아직 안 열리면(페이지 배포 전) 기록 없이 다음 시간대로 미룬다.
 for (const u of [`${base}/${next.id}.mp4`, `${base}/${next.id}-cover.jpg`]) {
-  const h = await fetch(u, { method: 'HEAD' }).catch(() => null);
+  // 새 커밋은 jsDelivr가 처음 한 번 늦게 열린다(2026-12-11 점심 놓침) → 10초 간격으로 6번까지 다시 본다.
+  let h = null;
+  for (let i = 0; i < 6 && !h?.ok; i++) { if (i) await new Promise((r) => setTimeout(r, 10000)); h = await fetch(u, { method: 'HEAD' }).catch(() => null); }
   if (!h?.ok) { console.log('주소가 아직 안 열림 · 다음에', u); process.exit(0); }
 }
 // 기록을 먼저 남긴다: 한 곳(틱톡 등)만 실패해도 릴스를 두 번 올리지 않게, 실패해도 되돌리지 않는다.
