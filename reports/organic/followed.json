@@ -1,3 +1,10 @@
 {
-  "threads:m-ceo (2026-12-11, 조회 67 / 중앙값 18)": {"followed_at": "2026-12-12", "queue": "threads/queue-2026-12-12-follow.json"}
+  "threads:m-ceo (2026-12-11, 조회 67 / 중앙값 18)": {
+    "followed_at": "2026-12-12",
+    "queue": "threads/queue-2026-12-12-follow.json"
+  },
+  "threads:m-win (2026-12-12, 조회 76 / 중앙값 24)": {
+    "followed_at": "2026-12-13",
+    "queue": "threads/queue-2026-12-13-follow.json"
+  }
 }
