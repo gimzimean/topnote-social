@@ -1,0 +1,292 @@
+{
+ "day": "2026-12-12",
+ "collected_at": "2026-12-13T09:45:35.021Z",
+ "app": {
+  "day": "2026-12-12",
+  "signups": 3,
+  "approved": 3,
+  "by_market": {
+   "KR": {
+    "signups": 3,
+    "approved": 3,
+    "onboarded": 3,
+    "calls_1on1": 30,
+    "talk_joins": 4,
+    "members_total": {
+     "pending": 99,
+     "approved": 43,
+     "rejected": 19
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 0,
+    "members_total": {
+     "approved": 3
+    }
+   }
+  },
+  "onboarded": 3,
+  "purchases": {},
+  "calls_1on1": 30,
+  "talk_joins": 4,
+  "members_total": {
+   "pending": 99,
+   "approved": 46,
+   "rejected": 19
+  },
+  "profiles_total": 164,
+  "visits_by_source": {
+   "fb": 5,
+   "ig": 235,
+   "th": 2,
+   "meta": 8,
+   "direct": 21,
+   "invite": 2,
+   "app_store": 68
+  },
+  "signups_by_source": {
+   "meta": 1,
+   "app_store": 2
+  },
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {},
+  "visit_sessions_by_source": {
+   "fb": 1,
+   "ig": 37,
+   "th": 1,
+   "meta": 5,
+   "direct": 5,
+   "invite": 2,
+   "app_store": 2
+  }
+ },
+ "instagram": {
+  "followers": 26,
+  "posts": 207,
+  "recent": [
+   {
+    "at": "2026-12-13T03:44:56+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 3억 대표들이 말 안 하는 연애의 불편한 진실 5가지 (돈 문제 아님) ",
+    "url": "https://www.instagram.com/reel/Dg38TAoKyqz/"
+   },
+   {
+    "at": "2026-12-12T11:44:46+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "지금 연봉 2억 받는 대표들의 20대 시절 5가지 ",
+    "url": "https://www.instagram.com/reel/Dg2Oa_Xouca/"
+   },
+   {
+    "at": "2026-12-12T03:42:49+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "성공한 남자가 두 번째 만남을 안 잡는 이유 10가지 (외모 아님) ",
+    "url": "https://www.instagram.com/reel/Dg1XQ9yRPOs/"
+   },
+   {
+    "at": "2026-12-11T11:42:21+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "연봉 3억 대표들이 연애를 안 하는 이유 10가지 (못 하는 게 아님) ",
+    "url": "https://www.instagram.com/reel/DgzpWeUBfDq/"
+   },
+   {
+    "at": "2026-12-11T03:58:14+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 2억 넘는 남자들이 소개팅을 끊는 불편한 진실 5가지 (바빠서 아님) ",
+    "url": "https://www.instagram.com/reel/Dgy0PWXhnA-/"
+   },
+   {
+    "at": "2026-12-10T12:28:53+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 0,
+    "title": "대표들이 퇴근하고 혼자 하는 것 5가지 (아무도 모름) ",
+    "url": "https://www.instagram.com/reel/DgxJ4ScBgii/"
+   },
+   {
+    "at": "2026-12-10T11:48:33+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "잘되는 남자들이 첫 통화에서 하는 것 5가지 ",
+    "url": "https://www.instagram.com/reel/DgxFRXwt7py/"
+   },
+   {
+    "at": "2026-12-10T05:45:59+0000",
+    "type": "CAROUSEL_ALBUM",
+    "likes": 0,
+    "comments": 0,
+    "title": "일에서는 결정이 제일 빠른데, 연애에서는 제일 늦는 사람들.",
+    "url": "https://www.instagram.com/p/Dgwb0uVHLRf/"
+   },
+   {
+    "at": "2026-12-10T05:29:27+0000",
+    "type": "CAROUSEL_ALBUM",
+    "likes": 0,
+    "comments": 0,
+    "title": "일에서는 결정이 제일 빠른데, 연애에서는 제일 늦는 사람들.",
+    "url": "https://www.instagram.com/p/DgwZ7oJnIVb/"
+   },
+   {
+    "at": "2026-12-09T13:45:58+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 0,
+    "title": "한 해를 끝내는 성공한 남자들의 방식 5가지 ",
+    "url": "https://www.instagram.com/reel/Dgut5_jq8mW/"
+   },
+   {
+    "at": "2026-12-09T13:44:17+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 0,
+    "title": "성공한 남자가 결혼 상대에게 진짜 원하는 것 5가지 (조건 아님) ",
+    "url": "https://www.instagram.com/reel/DgutuXisOsL/"
+   },
+   {
+    "at": "2026-12-09T13:43:44+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 0,
+    "title": "성공한 남자가 30대 후반까지 혼자인 진짜 이유 (눈 높아서 아님) ",
+    "url": "https://www.instagram.com/reel/DgutquEhk_f/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-13T09:32:47+0000",
+   "text": "전문직 남자들의 불편한 진실 5가지\n\n1. 직업을 말하는 순간 대화는 면",
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-13T03:46:14+0000",
+   "text": "연봉 3억 대표들이 말 안 하는 연애의 불편한 진실 5가지 (돈 문제 아",
+   "views": 5,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-12T11:46:15+0000",
+   "text": "지금 연봉 2억 받는 대표들의 20대 시절 5가지\n\n1. 통장 잔고 확인",
+   "views": 5,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-12T11:01:48+0000",
+   "text": "크리스마스 2주 전, 지금 해도 늦지 않은 솔크 탈출 3단계 ( 저장해둬",
+   "views": 64,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-12T09:31:49+0000",
+   "text": "20대에 무시받던 남자가 결국 이기는 이유 5가지\n\n1. 남 탓할 시간에",
+   "views": 79,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-12T03:44:09+0000",
+   "text": "성공한 남자가 두 번째 만남을 안 잡는 이유 10가지 (외모 아님)\n\n1",
+   "views": 22,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [
+  {
+   "campaign": "beet_merged_1123",
+   "spend": 142235,
+   "impressions": 2167,
+   "clicks": 47,
+   "ctr": 2.168897,
+   "installs": 0,
+   "link_clicks": 34
+  }
+ ],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 1649955,
+  "left": 45
+ },
+ "seo": {
+  "range": "2026-12-04~2026-12-10",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
