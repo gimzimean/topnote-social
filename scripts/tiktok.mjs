@@ -20,11 +20,13 @@ async function client(tokens) {
   const t = tokens.tiktok;
   if (!t) throw new Error('틱톡 토큰 없음 (node scripts/auth.mjs tiktok)');
   // 접근 토큰은 24시간. 1시간 남으면 새로 받는다.
-  if ((t.expires_at ?? 0) - Date.now() < 36e5) {
+  if (!t.access_token || (t.expires_at ?? 0) - Date.now() < 36e5) {
     const r = await json(await fetch(`${TT}/oauth/token/`, {
       method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({ client_key: process.env.TIKTOK_CLIENT_KEY, client_secret: process.env.TIKTOK_CLIENT_SECRET, grant_type: 'refresh_token', refresh_token: t.refresh_token }),
     }));
+    // 틱톡은 앱 키가 빠져도 200으로 답한다 → 빈 토큰을 저장하지 않게 멈춘다(2026-12-11 저녁부터 초안이 안 간 원인).
+    if (!r.access_token) throw new Error(`틱톡 토큰 갱신 실패: ${r.error ?? ''} ${r.error_description ?? ''}`);
     Object.assign(t, { access_token: r.access_token, refresh_token: r.refresh_token ?? t.refresh_token, expires_at: Date.now() + r.expires_in * 1000, scope: r.scope ?? t.scope });
     saveTokens(tokens);
   }
