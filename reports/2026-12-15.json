@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "collected_at": "2026-12-15T16:18:06.125Z",
+ "collected_at": "2026-12-16T09:58:25.460Z",
  "app": {
   "day": "2026-12-15",
   "signups": 1,
@@ -13,9 +13,9 @@
     "calls_1on1": 11,
     "talk_joins": 3,
     "members_total": {
-     "pending": 102,
-     "approved": 41,
-     "rejected": 21
+     "pending": 101,
+     "approved": 42,
+     "rejected": 20
     }
    },
    "US": {
@@ -36,11 +36,11 @@
   "calls_1on1": 11,
   "talk_joins": 4,
   "members_total": {
-   "pending": 102,
-   "approved": 44,
-   "rejected": 21
+   "pending": 101,
+   "approved": 45,
+   "rejected": 20
   },
-  "profiles_total": 167,
+  "profiles_total": 166,
   "visits_by_source": {
    "meta": 41,
    "direct": 2,
@@ -62,8 +62,16 @@
  },
  "instagram": {
   "followers": 26,
-  "posts": 211,
+  "posts": 212,
   "recent": [
+   {
+    "at": "2026-12-16T03:43:15+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 2억 의사·변호사들의 불편한 진실 5가지 ",
+    "url": "https://www.instagram.com/reel/Dg_qfwFRrWV/"
+   },
    {
     "at": "2026-12-15T03:42:44+0000",
     "type": "VIDEO",
@@ -151,30 +159,38 @@
     "comments": 1,
     "title": "잘되는 남자들이 첫 통화에서 하는 것 5가지 ",
     "url": "https://www.instagram.com/reel/DgxFRXwt7py/"
-   },
-   {
-    "at": "2026-12-10T05:45:59+0000",
-    "type": "CAROUSEL_ALBUM",
-    "likes": 0,
-    "comments": 0,
-    "title": "일에서는 결정이 제일 빠른데, 연애에서는 제일 늦는 사람들.",
-    "url": "https://www.instagram.com/p/Dgwb0uVHLRf/"
    }
   ]
  },
  "threads": [
   {
+   "at": "2026-12-16T09:33:10+0000",
+   "text": "바빠서 연애 못 한다는 말\n이제 좀 거짓말 같음ㅋㅋ\n퇴근길 3분은 있잖아",
+   "views": 1,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-16T03:44:39+0000",
+   "text": "연봉 2억 의사·변호사들의 불편한 진실 5가지\n\n1. 소개팅에서 직업이 ",
+   "views": 5,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
    "at": "2026-12-15T13:19:17+0000",
    "text": "대표님들.. 사업은 원래 이런건가요..?ㅠㅠ\n\n오늘은 좀 약해진 소리 하",
-   "views": 21,
+   "views": 38,
    "likes": 1,
-   "replies": 1,
+   "replies": 2,
    "reposts": 0
   },
   {
    "at": "2026-12-15T09:33:01+0000",
    "text": "사업하는 남자가 결혼정보회사에서 느끼는 불편한 진실 5가지\n\n1. 상담 ",
-   "views": 36,
+   "views": 42,
    "likes": 1,
    "replies": 0,
    "reposts": 0
@@ -182,7 +198,7 @@
   {
    "at": "2026-12-15T03:44:06+0000",
    "text": "30대 전문직 여성이 소개팅에서 겪는 불편한 진실 5가지 (눈 높아서 아",
-   "views": 7,
+   "views": 11,
    "likes": 0,
    "replies": 1,
    "reposts": 0
@@ -190,24 +206,8 @@
   {
    "at": "2026-12-14T12:13:42+0000",
    "text": "존예 여신 승무원 친구들이 공통적으로 좋아하는 직업군이 있던데요…\n\n삼전",
-   "views": 178,
+   "views": 222,
    "likes": 2,
-   "replies": 1,
-   "reposts": 0
-  },
-  {
-   "at": "2026-12-14T11:44:14+0000",
-   "text": "연봉 3억 남자들이 결국 결혼하는 여자 5가지 (예뻐서 아님)\n\n1. 내",
-   "views": 34,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0
-  },
-  {
-   "at": "2026-12-14T09:31:56+0000",
-   "text": "성공한 사람들 연애 얘기 보면\n결국 다 비슷한 말 하더라ㅋㅋ\n조건 말고 ",
-   "views": 42,
-   "likes": 0,
    "replies": 1,
    "reposts": 0
   }
@@ -219,7 +219,7 @@
   "left": 0
  },
  "seo": {
-  "range": "2026-12-06~2026-12-12",
+  "range": "2026-12-07~2026-12-13",
   "kr": {
    "total": {
     "clicks": 0,
