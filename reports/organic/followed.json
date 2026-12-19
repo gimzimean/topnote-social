@@ -10,5 +10,9 @@
   "threads:승무원 직업군 (2026-12-14, 조회 178 / 중앙값 30)": {
     "followed_at": "2026-12-16",
     "queue": "threads/queue-2026-12-16-follow.json"
+  },
+  "threads:영포티 2027 유행 (2026-12-07, 조회 115 / 중앙값 24)": {
+    "followed_at": "2026-12-19",
+    "queue": "threads/queue-2026-12-19-follow.json"
   }
 }
