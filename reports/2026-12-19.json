@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "collected_at": "2026-12-20T01:18:45.687Z",
+ "collected_at": "2026-12-20T01:29:15.535Z",
  "app": {
   "day": "2026-12-19",
   "signups": 0,
@@ -13,9 +13,9 @@
     "calls_1on1": 5,
     "talk_joins": 9,
     "members_total": {
-     "pending": 106,
+     "pending": 105,
      "approved": 41,
-     "rejected": 20
+     "rejected": 21
     }
    },
    "US": {
@@ -34,9 +34,9 @@
   "calls_1on1": 8,
   "talk_joins": 13,
   "members_total": {
-   "pending": 106,
+   "pending": 105,
    "approved": 44,
-   "rejected": 20
+   "rejected": 21
   },
   "profiles_total": 170,
   "visits_by_source": {
