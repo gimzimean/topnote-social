@@ -14,5 +14,9 @@
   "threads:영포티 2027 유행 (2026-12-07, 조회 115 / 중앙값 24)": {
     "followed_at": "2026-12-19",
     "queue": "threads/queue-2026-12-19-follow.json"
+  },
+  "threads:성공한 남자들의 공통점 5가지 (2026-12-10, 조회 94 / 중앙값 22)": {
+    "followed_at": "2026-12-20",
+    "queue": "threads/queue-2026-12-20-follow.json"
   }
 }
