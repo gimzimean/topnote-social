@@ -1,0 +1,285 @@
+{
+ "day": "2026-12-19",
+ "collected_at": "2026-12-20T01:18:45.687Z",
+ "app": {
+  "day": "2026-12-19",
+  "signups": 0,
+  "approved": 0,
+  "by_market": {
+   "KR": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 5,
+    "talk_joins": 9,
+    "members_total": {
+     "pending": 106,
+     "approved": 41,
+     "rejected": 20
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 3,
+    "talk_joins": 4,
+    "members_total": {
+     "approved": 3
+    }
+   }
+  },
+  "onboarded": 0,
+  "purchases": {},
+  "calls_1on1": 8,
+  "talk_joins": 13,
+  "members_total": {
+   "pending": 106,
+   "approved": 44,
+   "rejected": 20
+  },
+  "profiles_total": 170,
+  "visits_by_source": {
+   "threads": 8,
+   "app_store": 42
+  },
+  "signups_by_source": {},
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {},
+  "visit_sessions_by_source": {
+   "threads": 8,
+   "app_store": 4
+  }
+ },
+ "instagram": {
+  "followers": 26,
+  "posts": 219,
+  "recent": [
+   {
+    "at": "2026-12-19T11:43:53+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "30대에 대표가 된 남자들이 잃은 것 5가지 (아무도 말 안 함) ",
+    "url": "https://www.instagram.com/reel/DhIPwwWhmlf/"
+   },
+   {
+    "at": "2026-12-19T03:42:53+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 2억 남자가 지인 소개를 거절하는 진짜 이유 5가지 ",
+    "url": "https://www.instagram.com/reel/DhHYw1-o1pi/"
+   },
+   {
+    "at": "2026-12-18T11:42:57+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 5억 남자들이 첫 데이트에서 절대 안 하는 것 5가지 ",
+    "url": "https://www.instagram.com/reel/DhFq_JVo843/"
+   },
+   {
+    "at": "2026-12-18T03:44:23+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "통장엔 10억, 주말엔 혼자인 남자의 신호 5가지 ",
+    "url": "https://www.instagram.com/reel/DhE0LMoqNXZ/"
+   },
+   {
+    "at": "2026-12-17T11:44:31+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 1,
+    "title": "돈 잘 버는 남자와 연애하면 알게 되는 불편한 진실 5가지 (생각과 다름) ",
+    "url": "https://www.instagram.com/reel/DhDGYq_uY1K/"
+   },
+   {
+    "at": "2026-12-17T03:43:12+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "직원 50명 회사 대표들이 '저 사람은 다르다' 소리 듣는 습관 10가지 ",
+    "url": "https://www.instagram.com/reel/DhCPRUDhxHi/"
+   },
+   {
+    "at": "2026-12-16T11:44:15+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "38살 전문직 남자가 결혼을 미룬 진짜 이유 10가지 (일 때문 아님) ",
+    "url": "https://www.instagram.com/reel/DhAhiXuyFK-/"
+   },
+   {
+    "at": "2026-12-16T03:43:15+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 2억 의사·변호사들의 불편한 진실 5가지 ",
+    "url": "https://www.instagram.com/reel/Dg_qfwFRrWV/"
+   },
+   {
+    "at": "2026-12-15T03:42:44+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "30대 전문직 여성이 소개팅에서 겪는 불편한 진실 5가지 (눈 높아서 아님) ",
+    "url": "https://www.instagram.com/reel/Dg9Fpkgt-6g/"
+   },
+   {
+    "at": "2026-12-14T11:42:57+0000",
+    "type": "VIDEO",
+    "likes": 5,
+    "comments": 1,
+    "title": "연봉 3억 남자들이 결국 결혼하는 여자 5가지 (예뻐서 아님) ",
+    "url": "https://www.instagram.com/reel/Dg7XziJPSoJ/"
+   },
+   {
+    "at": "2026-12-14T03:43:29+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 1,
+    "title": "마흔 앞둔 대표들이 결혼 전에 꼭 보는 것 10가지 (조건 아님) ",
+    "url": "https://www.instagram.com/reel/Dg6g7dvoJ0l/"
+   },
+   {
+    "at": "2026-12-13T11:44:02+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "38살 연봉 2억 남자들이 아직 혼자인 진짜 이유 (눈 높아서 아님) ",
+    "url": "https://www.instagram.com/reel/Dg4zIzXB9u1/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-19T11:45:44+0000",
+   "text": "30대에 대표가 된 남자들이 잃은 것 5가지 (아무도 말 안 함)\n\n1.",
+   "views": 16,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-19T09:32:11+0000",
+   "text": "성공하면 여자 만나기 쉬워진다? 반은 맞고 반은 틀리다\n\n1. 만날 기회",
+   "views": 27,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-19T03:44:24+0000",
+   "text": "연봉 2억 남자가 지인 소개를 거절하는 진짜 이유 5가지\n\n1. 잘 안되",
+   "views": 7,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-18T11:45:29+0000",
+   "text": "연봉 5억 남자들이 첫 데이트에서 절대 안 하는 것 5가지\n\n1. 비싼 ",
+   "views": 10,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-18T09:31:53+0000",
+   "text": "하루 종일 일하고 나면\n사람 만날 힘이 진짜 없긴 해..\n근데 3분 통화",
+   "views": 5,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-18T03:46:01+0000",
+   "text": "통장엔 10억, 주말엔 혼자인 남자의 신호 5가지\n\n1. 주말 약속이 전",
+   "views": 1,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 1650000,
+  "left": 0
+ },
+ "seo": {
+  "range": "2026-12-11~2026-12-17",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 26.5
+   },
+   "pages": [
+    {
+     "key": "https://topnote.app/",
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 26.5
+    }
+   ],
+   "queries": [
+    {
+     "key": "topnotch",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 65
+    }
+   ]
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
