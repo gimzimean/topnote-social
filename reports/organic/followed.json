@@ -26,5 +26,9 @@
   "threads:소개팅 상대 프로필에서 제일 먼저 보는 거 (2026-12-08, 조회 75 / 중앙값 15)": {
     "followed_at": "2026-12-22",
     "queue": "threads/queue-2026-12-22-follow.json"
+  },
+  "threads:성공한 남자가 30대 후반까지 혼자인 진짜 이유 (2026-12-23, 조회 85 / 중앙값 15.5)": {
+    "followed_at": "2026-12-25",
+    "queue": "threads/queue-2026-12-25-follow.json"
   }
 }
