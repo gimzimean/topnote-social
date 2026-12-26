@@ -1,0 +1,271 @@
+{
+ "day": "2026-12-25",
+ "collected_at": "2026-12-26T02:34:24.902Z",
+ "app": {
+  "day": "2026-12-25",
+  "signups": 0,
+  "approved": 0,
+  "by_market": {
+   "KR": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 2,
+    "talk_joins": 2,
+    "members_total": {
+     "pending": 105,
+     "approved": 39,
+     "rejected": 22
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 0,
+    "members_total": {
+     "approved": 4
+    }
+   }
+  },
+  "onboarded": 0,
+  "purchases": {},
+  "calls_1on1": 2,
+  "talk_joins": 2,
+  "members_total": {
+   "pending": 105,
+   "approved": 43,
+   "rejected": 22
+  },
+  "profiles_total": 170,
+  "visits_by_source": {
+   "blog": 6,
+   "meta": 12,
+   "naver_blog": 13
+  },
+  "signups_by_source": {},
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {},
+  "visit_sessions_by_source": {
+   "blog": 6,
+   "meta": 1,
+   "naver_blog": 3
+  }
+ },
+ "instagram": {
+  "followers": 25,
+  "posts": 223,
+  "recent": [
+   {
+    "at": "2026-12-23T12:11:50+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "당신의 단 한 명은 언제 태어났을까요?\r \r",
+    "url": "https://www.instagram.com/reel/DhSmR-CBjXN/"
+   },
+   {
+    "at": "2026-12-21T03:44:31+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 3억 남자들이 절대 먼저 말 안 하는 것 5가지 ",
+    "url": "https://www.instagram.com/reel/DhMimu5t1BH/"
+   },
+   {
+    "at": "2026-12-20T11:44:36+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "마흔에 결혼을 결심한 대표들이 마음을 바꾼 순간 5가지 ",
+    "url": "https://www.instagram.com/reel/DhK0qi8sQRM/"
+   },
+   {
+    "at": "2026-12-20T03:42:32+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "여자들이 말하는 '대화해 보면 반하는 대표님' 5가지 (외모 아님) ",
+    "url": "https://www.instagram.com/reel/DhJ9j7GTa68/"
+   },
+   {
+    "at": "2026-12-19T11:43:53+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "30대에 대표가 된 남자들이 잃은 것 5가지 (아무도 말 안 함) ",
+    "url": "https://www.instagram.com/reel/DhIPwwWhmlf/"
+   },
+   {
+    "at": "2026-12-19T03:42:53+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 2억 남자가 지인 소개를 거절하는 진짜 이유 5가지 ",
+    "url": "https://www.instagram.com/reel/DhHYw1-o1pi/"
+   },
+   {
+    "at": "2026-12-18T11:42:57+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 5억 남자들이 첫 데이트에서 절대 안 하는 것 5가지 ",
+    "url": "https://www.instagram.com/reel/DhFq_JVo843/"
+   },
+   {
+    "at": "2026-12-18T03:44:23+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "통장엔 10억, 주말엔 혼자인 남자의 신호 5가지 ",
+    "url": "https://www.instagram.com/reel/DhE0LMoqNXZ/"
+   },
+   {
+    "at": "2026-12-17T11:44:31+0000",
+    "type": "VIDEO",
+    "likes": 2,
+    "comments": 1,
+    "title": "돈 잘 버는 남자와 연애하면 알게 되는 불편한 진실 5가지 (생각과 다름) ",
+    "url": "https://www.instagram.com/reel/DhDGYq_uY1K/"
+   },
+   {
+    "at": "2026-12-17T03:43:12+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "직원 50명 회사 대표들이 '저 사람은 다르다' 소리 듣는 습관 10가지 ",
+    "url": "https://www.instagram.com/reel/DhCPRUDhxHi/"
+   },
+   {
+    "at": "2026-12-16T11:44:15+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "38살 전문직 남자가 결혼을 미룬 진짜 이유 10가지 (일 때문 아님) ",
+    "url": "https://www.instagram.com/reel/DhAhiXuyFK-/"
+   },
+   {
+    "at": "2026-12-16T03:43:15+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 2억 의사·변호사들의 불편한 진실 5가지 ",
+    "url": "https://www.instagram.com/reel/Dg_qfwFRrWV/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-25T09:31:49+0000",
+   "text": "한 해를 끝내는 성공한 남자들의 방식 5가지\n\n1. 1년 숫자를 혼자 조",
+   "views": 5,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-24T09:31:50+0000",
+   "text": "당신의 단 한 명은 언제 태어났을까요?\n\n댓글에 생년월일이랑 태어난 시간",
+   "views": 9,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-23T09:31:55+0000",
+   "text": "성공한 남자가 30대 후반까지 혼자인 진짜 이유 (눈 높아서 아님)\n\n1",
+   "views": 93,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-22T09:33:09+0000",
+   "text": "소개팅 나가면 첫 질문이\n「무슨 일 하세요」인 게 은근 피곤함..\n목소리",
+   "views": 14,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-21T09:32:24+0000",
+   "text": "돈을 많이 벌수록 연애가 어려워지는 불편한 진실 5가지 (바빠서 아님)\n",
+   "views": 38,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-21T03:46:41+0000",
+   "text": "연봉 3억 남자들이 절대 먼저 말 안 하는 것 5가지\n\n1. 사실 많이 ",
+   "views": 19,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 1650000,
+  "left": 0
+ },
+ "seo": {
+  "range": "2026-12-17~2026-12-23",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
