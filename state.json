@@ -443,9 +443,10 @@
   "m4-attract",
   "m4-marry-late",
   "m4-unsaid",
-  "m6-yearend"
+  "m6-yearend",
+  "m6-newyear"
  ],
- "list_last_slot": "2026-12-29-am",
+ "list_last_slot": "2026-12-29-pm",
  "recycle": {
   "m3-first-call": {
    "first": "2026-12-10",
@@ -552,6 +553,10 @@
   "ceo-truth": {
    "first": "2026-12-09",
    "views": 467
+  },
+  "m6-newyear": {
+   "first": "2026-12-29",
+   "views": 0
   }
  },
  "recycle_last_day": "2026-12-29"
