@@ -57,7 +57,9 @@ const step = async (name, fn) => {
 
 await step('릴스', async () => {
   if (doneReel) return `이미 올림 ${doneReel}`;
-  const id = await igPublish({ media_type: 'REELS', video_url: url, cover_url: cover, caption, share_to_feed: 'true' });
+  // IG_TRIAL=1: 체험 릴스(팔로워 아닌 사람에게 먼저, 반응 좋으면 자동으로 일반 릴스로 · 재활용 2단계, 2026-12-29)
+  const trial = process.env.IG_TRIAL === '1' ? { trial_params: JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' }) } : { share_to_feed: 'true' };
+  const id = await igPublish({ media_type: 'REELS', video_url: url, cover_url: cover, caption, ...trial });
   await ig(`${id}/comments`, { message: comment }).catch((e) => console.error(`[릴스] 댓글 실패: ${e.message}`));
   const link = await json(await fetch(`${IG}/${id}?fields=permalink&access_token=${it.access_token}`)).catch(() => ({}));
   return `${id} ${link.permalink ?? ''}`;

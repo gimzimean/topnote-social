@@ -27,6 +27,13 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
         run: node scripts/list-queue.mjs
+      # 2026-12-29 대표: 릴스 한 편을 다섯 번(체험 릴스 → 30일 뒤 반전 → 90일 → 180일), 저녁에 하루 한 편(scripts/recycle-queue.mjs)
+      - name: 릴스 재활용
+        if: always()
+        env:
+          TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+          FB_SYSTEM_TOKEN: ${{ secrets.FB_SYSTEM_TOKEN }}
+        run: node scripts/recycle-queue.mjs
       - name: 올린 기록·새 토큰 저장
         if: always()
         run: |

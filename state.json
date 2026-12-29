@@ -445,5 +445,77 @@
   "m4-unsaid",
   "m6-yearend"
  ],
- "list_last_slot": "2026-12-29-am"
+ "list_last_slot": "2026-12-29-am",
+ "recycle": {
+  "m3-first-call": {
+   "first": "2026-12-10"
+  },
+  "m4-ceo-night": {
+   "first": "2026-12-10"
+  },
+  "m4-dating-truth": {
+   "first": "2026-12-11"
+  },
+  "m4-why-alone-10": {
+   "first": "2026-12-11"
+  },
+  "m5-second-10": {
+   "first": "2026-12-12"
+  },
+  "m4-teen": {
+   "first": "2026-12-12"
+  },
+  "m5-ceo-truth": {
+   "first": "2026-12-13"
+  },
+  "m4-why-single": {
+   "first": "2026-12-13"
+  },
+  "m5-marry-10": {
+   "first": "2026-12-14"
+  },
+  "m4-wife": {
+   "first": "2026-12-14"
+  },
+  "m5-pro-women-truth": {
+   "first": "2026-12-15",
+   "skip": "여자 주인공 편(대표 12/15) · 재활용 안 함"
+  },
+  "m4-pro": {
+   "first": "2026-12-16"
+  },
+  "m5-late-10": {
+   "first": "2026-12-16"
+  },
+  "m4-respect-10": {
+   "first": "2026-12-17"
+  },
+  "m5-rich-truth": {
+   "first": "2026-12-17"
+  },
+  "m4-signs": {
+   "first": "2026-12-18"
+  },
+  "m4-rich-date": {
+   "first": "2026-12-18"
+  },
+  "m4-friend-intro": {
+   "first": "2026-12-19"
+  },
+  "m4-success-cost": {
+   "first": "2026-12-19"
+  },
+  "m4-attract": {
+   "first": "2026-12-20"
+  },
+  "m4-marry-late": {
+   "first": "2026-12-20"
+  },
+  "m4-unsaid": {
+   "first": "2026-12-21"
+  },
+  "m6-yearend": {
+   "first": "2026-12-29"
+  }
+ }
 }
