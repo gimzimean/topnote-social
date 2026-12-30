@@ -30,5 +30,9 @@
   "threads:성공한 남자가 30대 후반까지 혼자인 진짜 이유 (2026-12-23, 조회 85 / 중앙값 15.5)": {
     "followed_at": "2026-12-25",
     "queue": "threads/queue-2026-12-25-follow.json"
+  },
+  "threads:사주에서 제일 잘 맞는다는데 실제로 말도 잘 통할까 (2026-12-28, 조회 54 / 중앙값 16)": {
+    "followed_at": "2026-12-30",
+    "queue": "threads/queue-2026-12-30-follow.json"
   }
 }
