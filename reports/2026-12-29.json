@@ -1,0 +1,281 @@
+{
+ "day": "2026-12-29",
+ "collected_at": "2026-12-30T02:56:24.509Z",
+ "app": {
+  "day": "2026-12-29",
+  "signups": 0,
+  "approved": 0,
+  "by_market": {
+   "KR": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 1,
+    "talk_joins": 1,
+    "members_total": {
+     "pending": 104,
+     "approved": 39,
+     "rejected": 21
+    }
+   },
+   "US": {
+    "signups": 0,
+    "approved": 0,
+    "onboarded": 0,
+    "calls_1on1": 0,
+    "talk_joins": 0,
+    "members_total": {
+     "approved": 4
+    }
+   }
+  },
+  "onboarded": 0,
+  "purchases": {},
+  "calls_1on1": 1,
+  "talk_joins": 1,
+  "members_total": {
+   "pending": 104,
+   "approved": 43,
+   "rejected": 21
+  },
+  "profiles_total": 168,
+  "visits_by_source": {
+   "blog": 12,
+   "direct": 6,
+   "tiktok": 2,
+   "threads": 24,
+   "(not set)": 3,
+   "app_store": 26,
+   "instagram": 50,
+   "member-invite": 1
+  },
+  "signups_by_source": {},
+  "installs_by_source": {},
+  "store_button_clicks": 0,
+  "installs_by_platform": {},
+  "visit_sessions_by_source": {
+   "blog": 10,
+   "direct": 3,
+   "tiktok": 2,
+   "threads": 6,
+   "(not set)": 1,
+   "app_store": 2,
+   "instagram": 6,
+   "member-invite": 1
+  }
+ },
+ "instagram": {
+  "followers": 25,
+  "posts": 227,
+  "recent": [
+   {
+    "at": "2026-12-29T11:45:39+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "성공한 남자가 아무나 안 만나는 이유 10가지 ",
+    "url": "https://www.instagram.com/reel/DhiAB4Rw68V/"
+   },
+   {
+    "at": "2026-12-29T11:42:50+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "새해엔 연애한다던 대표들이 또 혼자인 이유 5가지 (바빠서 아님)\r \r",
+    "url": "https://www.instagram.com/reel/Dhh_rT8qMp3/"
+   },
+   {
+    "at": "2026-12-29T11:40:10+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "성공한 남자가 아무나 안 만나는 이유 10가지 ",
+    "url": "https://www.instagram.com/reel/Dhh_aKYugOc/"
+   },
+   {
+    "at": "2026-12-29T05:51:41+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연말에 혼자인 대표들이 하는 생각 5가지 (아무도 모름)\r \r",
+    "url": "https://www.instagram.com/reel/DhhXh9WMnm1/"
+   },
+   {
+    "at": "2026-12-23T12:11:50+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "당신의 단 한 명은 언제 태어났을까요?\r \r",
+    "url": "https://www.instagram.com/reel/DhSmR-CBjXN/"
+   },
+   {
+    "at": "2026-12-21T03:44:31+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 3억 남자들이 절대 먼저 말 안 하는 것 5가지 ",
+    "url": "https://www.instagram.com/reel/DhMimu5t1BH/"
+   },
+   {
+    "at": "2026-12-20T11:44:36+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "마흔에 결혼을 결심한 대표들이 마음을 바꾼 순간 5가지 ",
+    "url": "https://www.instagram.com/reel/DhK0qi8sQRM/"
+   },
+   {
+    "at": "2026-12-20T03:42:32+0000",
+    "type": "VIDEO",
+    "likes": 1,
+    "comments": 1,
+    "title": "여자들이 말하는 '대화해 보면 반하는 대표님' 5가지 (외모 아님) ",
+    "url": "https://www.instagram.com/reel/DhJ9j7GTa68/"
+   },
+   {
+    "at": "2026-12-19T11:43:53+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "30대에 대표가 된 남자들이 잃은 것 5가지 (아무도 말 안 함) ",
+    "url": "https://www.instagram.com/reel/DhIPwwWhmlf/"
+   },
+   {
+    "at": "2026-12-19T03:42:53+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 2억 남자가 지인 소개를 거절하는 진짜 이유 5가지 ",
+    "url": "https://www.instagram.com/reel/DhHYw1-o1pi/"
+   },
+   {
+    "at": "2026-12-18T11:42:57+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "연봉 5억 남자들이 첫 데이트에서 절대 안 하는 것 5가지 ",
+    "url": "https://www.instagram.com/reel/DhFq_JVo843/"
+   },
+   {
+    "at": "2026-12-18T03:44:23+0000",
+    "type": "VIDEO",
+    "likes": 0,
+    "comments": 1,
+    "title": "통장엔 10억, 주말엔 혼자인 남자의 신호 5가지 ",
+    "url": "https://www.instagram.com/reel/DhE0LMoqNXZ/"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "at": "2026-12-29T11:44:11+0000",
+   "text": "새해엔 연애한다던 대표들이 또 혼자인 이유 5가지 (바빠서 아님)\r\n\r\n",
+   "views": 14,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-29T10:02:50+0000",
+   "text": "많이 만날 필요 없음\n단 한 명만 제대로 만나면 됨\n\n생년월일이랑 태어난",
+   "views": 2,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-29T05:53:22+0000",
+   "text": "연말에 혼자인 대표들이 하는 생각 5가지 (아무도 모름)\r\n\r\n1. 올해",
+   "views": 9,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-28T10:55:37+0000",
+   "text": "사주에서 제일 잘 맞는다는데, 실제로 말도 잘 통할까?\n\n연말이라 사주 ",
+   "views": 59,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-28T10:02:38+0000",
+   "text": "사업 운은 매년 보면서\n내 짝이 언제 태어났는지는 왜 안 봄?ㅋㅋ\n\n생년",
+   "views": 23,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  },
+  {
+   "at": "2026-12-27T10:02:03+0000",
+   "text": "'선생님' 소리 듣는 남자들이 단 한 명을 고르는 기준 5가지\n\n1. 직",
+   "views": 8,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0
+  }
+ ],
+ "meta_ads": [],
+ "meta_cap": {
+  "spend_cap": 1650000,
+  "spent_since_cap": 1650000,
+  "left": 0
+ },
+ "seo": {
+  "range": "2026-12-21~2026-12-27",
+  "kr": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  },
+  "us": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   "pages": [],
+   "queries": []
+  }
+ },
+ "queue": {
+  "cards_posted": 56,
+  "cards_total": 112,
+  "reels_posted": [
+   "ep1",
+   "ep2",
+   "ep3",
+   "ep4",
+   "ep7",
+   "ep15",
+   "ep17",
+   "ep13",
+   "ep18",
+   "ep16",
+   "ep5",
+   "ep6",
+   "ep8",
+   "ep9",
+   "ep10",
+   "ep19",
+   "ep20",
+   "ep21",
+   "ep22",
+   "ep23",
+   "ep24",
+   "ep25",
+   "ep26"
+  ]
+ },
+ "not_collected": [
+  "틱톡 광고(API 연결 없음 — 틱톡 광고 관리자에서 확인)",
+  "인스타 조회수(토큰 권한 없음)"
+ ]
+}
