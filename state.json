@@ -447,9 +447,10 @@
   "m6-newyear",
   "m6-one",
   "m6-call",
-  "m6-saju"
+  "m6-saju",
+  "m6-regret"
  ],
- "list_last_slot": "2026-12-31-am",
+ "list_last_slot": "2026-12-31-pm",
  "recycle": {
   "m3-first-call": {
    "first": "2026-12-10",
@@ -514,7 +515,8 @@
   "m5-rich-truth": {
    "first": "2026-12-17",
    "views": 1180,
-   "best": "2026-12-29"
+   "best": "2026-12-29",
+   "flip": "2026-12-31"
   },
   "m4-signs": {
    "first": "2026-12-18",
@@ -568,8 +570,16 @@
   },
   "m6-call": {
    "first": "2026-12-30",
+   "views": 112
+  },
+  "m6-saju": {
+   "first": "2026-12-31",
+   "views": 106
+  },
+  "m6-regret": {
+   "first": "2026-12-31",
    "views": 0
   }
  },
- "recycle_last_day": "2026-12-30"
+ "recycle_last_day": "2026-12-31"
 }
