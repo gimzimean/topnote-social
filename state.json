@@ -446,9 +446,10 @@
   "m6-yearend",
   "m6-newyear",
   "m6-one",
-  "m6-call"
+  "m6-call",
+  "m6-saju"
  ],
- "list_last_slot": "2026-12-30-pm",
+ "list_last_slot": "2026-12-31-am",
  "recycle": {
   "m3-first-call": {
    "first": "2026-12-10",
