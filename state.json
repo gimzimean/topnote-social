@@ -450,9 +450,10 @@
   "m6-saju",
   "m6-regret",
   "m7-jan1",
-  "m7-turn40"
+  "m7-turn40",
+  "m7-picky"
  ],
- "list_last_slot": "2027-01-01-pm",
+ "list_last_slot": "2027-01-02-am",
  "recycle": {
   "m3-first-call": {
    "first": "2026-12-10",
