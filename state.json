@@ -601,6 +601,10 @@
   "m7-doctor": {
    "first": "2027-01-02",
    "views": 0
+  },
+  "event-jan-fast": {
+   "first": "2027-01-03",
+   "skip": true
   }
  },
  "recycle_last_day": "2026-12-31"
