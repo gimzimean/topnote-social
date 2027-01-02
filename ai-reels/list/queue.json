@@ -134,5 +134,29 @@
  {
   "id": "m7-saju-year",
   "comment": "당신의 단 한 명은 언제 태어났을까요?"
+ },
+ {
+  "id": "m8-seollal",
+  "comment": "올해 설엔 부모님께 뭐라고 답하실 건가요?"
+ },
+ {
+  "id": "m8-lawyer",
+  "comment": "이기는 것보다 어려운 게 몇 번인가요?"
+ },
+ {
+  "id": "m8-rich-lonely",
+  "comment": "옆자리에 태우고 싶은 사람, 있으신가요?"
+ },
+ {
+  "id": "m8-her-leave",
+  "comment": "그때 한마디만 했다면 달라졌을까요?"
+ },
+ {
+  "id": "m8-monday",
+  "comment": "올해 계획표 첫 줄엔 무엇을 적으셨나요?"
+ },
+ {
+  "id": "m8-saju-skeptic",
+  "comment": "운명의 상대가 태어난 날, 궁금하지 않으세요?"
  }
 ]
