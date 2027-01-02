@@ -451,9 +451,10 @@
   "m6-regret",
   "m7-jan1",
   "m7-turn40",
-  "m7-picky"
+  "m7-picky",
+  "m7-doctor"
  ],
- "list_last_slot": "2027-01-02-am",
+ "list_last_slot": "2027-01-02-pm",
  "recycle": {
   "m3-first-call": {
    "first": "2026-12-10",
@@ -587,10 +588,18 @@
   },
   "m7-jan1": {
    "first": "2027-01-01",
-   "views": 117
+   "views": 123
   },
   "m7-turn40": {
    "first": "2027-01-01",
+   "views": 112
+  },
+  "m7-picky": {
+   "first": "2027-01-02",
+   "views": 107
+  },
+  "m7-doctor": {
+   "first": "2027-01-02",
    "views": 0
   }
  },
